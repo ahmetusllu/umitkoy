@@ -1,0 +1,744 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-24T12:36:06.116536+00:00",
+  "method": "İşletme kaydı → yükleyen katkı profili → yalnız hedef kafenin fotoğraf grubu → tekil Maps görüntüleyicisi",
+  "scope": "Herkese açık ve bu oturumda erişilen kaynaklar; bütün Google Maps galerisinin eksiksiz dökümü olduğu iddia edilmez.",
+  "counts": {
+    "records": 25,
+    "unique_images": 16,
+    "new_unique_images": 12,
+    "duplicates": 9,
+    "unique_by_cafe": {
+      "deluna": 8,
+      "cups": 4,
+      "bikavanoz": 1,
+      "bam": 3
+    },
+    "new_unique_by_cafe": {
+      "bam": 2,
+      "cups": 3,
+      "deluna": 7
+    }
+  },
+  "categories": {
+    "giris": "Giriş",
+    "cephe": "Cephe",
+    "dekor": "Dekor",
+    "teras": "Teras",
+    "tezgah": "Tezgâh",
+    "oturma": "Oturma",
+    "mobilya": "Mobilya",
+    "aydinlatma": "Aydınlatma"
+  },
+  "photos": [
+    {
+      "id": "gm-photo-deluna-01",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhC6AdIJf286AirIFKYSn4Fq",
+      "source_photo_url": "https://www.google.com/maps/@39.895581,32.705655,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhC6AdIJf286AirIFKYSn4Fq!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhJmfG7JCZOQSYS8uAjNE4iOMmiorB825w-61UbRf41D1zh3BrTPJ0214BLOXrS_DeSP6EBVtkRzuGd4xqQsTWc51ziaZS9Wn4Htll0ZUMGFZYGDA1HSWAgptN6KYsrOmJKumOlOEzkdLud%3Dw86-h114-k-no!7i3000!8i4000?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": null,
+      "local_file": "kaynaklar/google_maps/deluna_referans.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "52b7ac172a2763538cc982d23fbe4ccc80a018be5c4bee5bfdaec20226d3e342",
+      "duplicate_of": null,
+      "previous_reference": true,
+      "visually_reviewed": true,
+      "categories": [
+        "giris",
+        "dekor",
+        "teras",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Camlı bahçe odası, desenli karo zemin, örgü sarkıtlar, gövde çevresinde yuvarlak ahşap oturma ve örgülü ahşap koltuklar.",
+      "branch_status": "correct_place_previously_checked"
+    },
+    {
+      "id": "gm-photo-cups-01",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3I_NiwE",
+      "source_photo_url": "https://www.google.com/maps/@39.895753,32.705472,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICe3I_NiwE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Wj_lQk1ZzUREFDuKHY8-LTHqadWoseokYmw1q_PKzkwH_hPJYN0uQNHqjtGH3Iulm7Ok-3v1fp9oARLISBB0qGRiCPuZzan5n0lPe_C0qf4sbhIgSFx4w2pJYNwfvBt0nxl2rfu%3Dw86-h114-k-no!7i1512!8i2016?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": null,
+      "local_file": "kaynaklar/google_maps/cups_referans.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-08",
+      "sha256": "028a08a6b87326de39e0e2374105db2c9946ad2e890e8342ce363f2f07b34ad7",
+      "duplicate_of": null,
+      "previous_reference": true,
+      "visually_reviewed": true,
+      "categories": [
+        "giris",
+        "cephe",
+        "dekor",
+        "teras",
+        "aydinlatma"
+      ],
+      "observation": "Açık renk cephe, siyah doğramalar, üç çizgili tente, kabartma yazı, duvar aplikleri ve yükseltilmiş ön sahanlık.",
+      "branch_status": "correct_place_previously_checked"
+    },
+    {
+      "id": "gm-photo-bikavanoz-01",
+      "cafe_id": "bikavanoz",
+      "cafe_name": "Cafe Bi’Kavanoz",
+      "photo_id": "CIHM0ogKEICAgIC_2paMtgE",
+      "source_photo_url": "https://www.google.com/maps/@39.895642,32.705598,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIC_2paMtgE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WioYrrxf1x-ykdWweH3V4l28P6Qe-8bQcGxQoKiQ-ZeZstlTDOFILHG9nOdYyYVnMawsoBxL8YuWKF1nO_kx_-nhQ0SE1lWoJ4-BQi_Gi61EI43LgEpwsFiOJL0BuweTe0KopoO0A%3Dw129-h86-k-no!7i7008!8i4672?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": null,
+      "local_file": "kaynaklar/google_maps/bikavanoz_referans.jpg",
+      "uploader": "Özge Köktürk",
+      "uploader_type": "customer",
+      "photo_label_date": "2025-01",
+      "capture_date_label": "2025-01",
+      "sha256": "f47b606a2628d7f042c866a7d0910477ecfc2cc25bf57b009f2b83e84290c06e",
+      "duplicate_of": null,
+      "previous_reference": true,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "teras",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Camlı bahçe bölümü, krem tavan kirişleri, küçük sıcak ışıklar, çiçek desenli sırtlı krem sandalyeler ve ahşap üstlü ayaklı masalar.",
+      "branch_status": "correct_place_previously_checked"
+    },
+    {
+      "id": "gm-photo-bam-01",
+      "cafe_id": "bam",
+      "cafe_name": "BAM Board Game Cafe",
+      "photo_id": "CIHM0ogKEICAgICV5MqehQE",
+      "source_photo_url": "https://www.google.com/maps/@39.895454,32.705432,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICV5MqehQE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhT-bq_dtvKaofB3-iqfwzU80tzsAOwizRbYlpP4h30JHnXnVmduyqPsNxjvXmu06Y2fSeEDP4jxWiQiQWoZ8UkX430ZTfyKivu5TD6cOI61z4WKrwS0_2EDLGXbALMQ27ipMPjVg%3Dw86-h86-k-no!7i1080!8i1080?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": null,
+      "local_file": "kaynaklar/google_maps/bam_referans.jpg",
+      "uploader": "Bam Board Game Cafe",
+      "uploader_type": "business",
+      "photo_label_date": "2023-12",
+      "capture_date_label": "2023-12",
+      "sha256": "1322a58e8e9c82e7630405237c7e173dda7396e1966a63547bd9c25c3d5b9dee",
+      "duplicate_of": null,
+      "previous_reference": true,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "mobilya"
+      ],
+      "observation": "Ahşap masa yüzeyi, ahşap BAM harfleri, renkli oyun kutusu siluetleri ve cam kupalar.",
+      "branch_status": "correct_place_previously_checked"
+    },
+    {
+      "id": "bam-profile-01",
+      "cafe_id": "bam",
+      "cafe_name": "BAM Board Game Cafe",
+      "photo_id": "CIHM0ogKEICAgICV5MqehQE",
+      "source_photo_url": "https://www.google.com/maps/contrib/111658386981315154898/photos/@39.895454,32.705432,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICV5MqehQE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CO_YLbGtdb-7-oy5xmSALNXJcDGzb4tkbvRI3WGzdjsSQN1GJTMDzT2tXGAWvKdIbVMmEtsMtlMAqoL-MFVriZFOvPjUJf8eCft6JOjqI1gX3u2nxcLlaAVmz8dNeToj9zjajb_Hw%3Dw365-h365-k-no!7i1080!8i1080!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/111658386981315154898/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/bam_ek_01.jpg",
+      "uploader": "Bam Board Game Cafe",
+      "uploader_type": "business",
+      "photo_label_date": "2023-12",
+      "capture_date_label": "2023-12",
+      "sha256": "1322a58e8e9c82e7630405237c7e173dda7396e1966a63547bd9c25c3d5b9dee",
+      "duplicate_of": "gm-photo-bam-01",
+      "duplicate_reason": "same_photo_id",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Mevcut BAM kapak fotoğrafı (gm-photo-bam-01) ile aynı görüntü içeriği; katkı profilinde tekrar kayıt.",
+      "branch_status": "Google Maps public profile place group names BAM and address Mutlukent 1950 Sk no9",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "bam-profile-02",
+      "cafe_id": "bam",
+      "cafe_name": "BAM Board Game Cafe",
+      "photo_id": null,
+      "source_photo_url": "https://www.google.com/maps/contrib/111658386981315154898/photos",
+      "source_profile_url": "https://maps.google.com/maps/contrib/111658386981315154898/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/bam_ek_02.jpg",
+      "uploader": "Bam Board Game Cafe",
+      "uploader_type": "business",
+      "photo_label_date": "2023-12",
+      "capture_date_label": "2023-12",
+      "sha256": "1322a58e8e9c82e7630405237c7e173dda7396e1966a63547bd9c25c3d5b9dee",
+      "duplicate_of": "gm-photo-bam-01",
+      "duplicate_reason": "same_image_content_or_verified_alias",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Mevcut BAM kapak fotoğrafı (gm-photo-bam-01) ile aynı görüntü içeriği; katkı profilinde tekrar kayıt.",
+      "branch_status": "Google Maps public profile place group names BAM and address Mutlukent 1950 Sk no9",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "bam-profile-03",
+      "cafe_id": "bam",
+      "cafe_name": "BAM Board Game Cafe",
+      "photo_id": "CIHM0ogKEICAgICV5PyitwE",
+      "source_photo_url": "https://www.google.com/maps/contrib/111658386981315154898/photos/@39.895454,32.705432,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICV5PyitwE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-COE0wZT1Tdt3Mf7YG0ugscAaajGjoZeezUbcRvRlspy-Z4wMn9Lz6Z46JpDeUFROr_jZXuW3vnD2uyKxiZ3xoQSyAQFxoESNB3IP29tZ8Z1KlZAkio_MaLO6nJkQw3NTQbD-2Ipyw%3Dw365-h486-k-no!7i1200!8i1600!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/111658386981315154898/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/bam_ek_03.jpg",
+      "uploader": "Bam Board Game Cafe",
+      "uploader_type": "business",
+      "photo_label_date": "2023-12",
+      "capture_date_label": "2023-12",
+      "sha256": "1b2fde1c50da469904deb78f157a959bc5c8bf08862dc68ccd409c02cf8a8d12",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "tezgah",
+        "dekor",
+        "aydinlatma"
+      ],
+      "observation": "Açık gri servis yüzeyi üzerinde figürler ve beyaz/siyah kask; arkada koyu menü panelleri, kahve makinesi, blender ve pompa şişeleri; sağda siyah davlumbaz; tavanda gömme yuvarlak ışık görülüyor.",
+      "branch_status": "Google Maps public profile place group names BAM and address Mutlukent 1950 Sk no9",
+      "limits": [
+        "Tezgâhın tam çevresi ve metre ölçüsü bilinmiyor.",
+        "Yakın plan, toplam oda yerleşimini veya müşteri kapısını göstermiyor."
+      ]
+    },
+    {
+      "id": "bam-profile-04",
+      "cafe_id": "bam",
+      "cafe_name": "BAM Board Game Cafe",
+      "photo_id": "CIHM0ogKEICAgICV5IjKfA",
+      "source_photo_url": "https://www.google.com/maps/contrib/111658386981315154898/photos/@39.895454,32.705432,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICV5IjKfA!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CMzEGRCiL4iKiXzaI8Bj-s92h2W3DugS9PGCQ0pJqtZfCPFs8mOOFTd3jF3JXnTtZ0X3Yzphx6286p0rSuEZ0B1O26gHm7tGageSc6x5SaZoQ8SB5FAlwxT_QgGjo9Qqlq2CAUC%3Dw365-h486-k-no!7i1200!8i1600!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/111658386981315154898/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/bam_ek_04.jpg",
+      "uploader": "Bam Board Game Cafe",
+      "uploader_type": "business",
+      "photo_label_date": "2023-12",
+      "capture_date_label": "2023-12",
+      "sha256": "1b2fde1c50da469904deb78f157a959bc5c8bf08862dc68ccd409c02cf8a8d12",
+      "duplicate_of": "bam-profile-03",
+      "duplicate_reason": "same_image_content_or_verified_alias",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "tezgah",
+        "dekor",
+        "aydinlatma"
+      ],
+      "observation": "03 numaralı tezgâh yakın planıyla aynı görüntü içeriği; ayrı Google fotoğraf kimliği olsa da yeni benzersiz görüntü sayılmadı.",
+      "branch_status": "Google Maps public profile place group names BAM and address Mutlukent 1950 Sk no9",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "bam-profile-05",
+      "cafe_id": "bam",
+      "cafe_name": "BAM Board Game Cafe",
+      "photo_id": "CIHM0ogKEICAgICV5Iiidg",
+      "source_photo_url": "https://www.google.com/maps/contrib/111658386981315154898/photos/@39.895454,32.705432,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICV5Iiidg!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-COltzHNR-mmNIPFjO3pqbyiMpdQhgxOwSRpN3j9hFwAdgj6-OjM-9O-V9q7t4wXq4bfpuVGHIzNYZlBZ48RhxolXopdEuvP4MNNF0qrzl7kfrH1KSKpEgFLmT41GuLnknlIfzQ%3Dw365-h273-k-no!7i1288!8i966!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/111658386981315154898/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/bam_ek_05.jpg",
+      "uploader": "Bam Board Game Cafe",
+      "uploader_type": "business",
+      "photo_label_date": "2023-12",
+      "capture_date_label": "2023-12",
+      "sha256": "c0af78825801e05f5be6fa5084fd160f970b9179810848566e93c5b555360a3b",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "tezgah",
+        "dekor",
+        "aydinlatma"
+      ],
+      "observation": "Önde içeceklerin görüldüğü cam servis vitrini ve soğuk beyaz ışık şeridi; üstünde ahşap BAM harfleri, kavanozlar ve küçük oyun parçaları; arkada çok panelli siyah menü duvarı, açık raf ve sağda davlumbaz; tavanda üç yuvarlak spot görülüyor.",
+      "branch_status": "Google Maps public profile place group names BAM and address Mutlukent 1950 Sk no9",
+      "limits": [
+        "Yazıların tamamı veya fiyatlar geometriye/dokuya kopyalanmadı.",
+        "Tezgâh ve masa arasındaki gerçek mesafe ile bütün salon planı bilinmiyor."
+      ]
+    },
+    {
+      "id": "cups-profile-01",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICemrvTaA",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICemrvTaA!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CMYFs6ERv09gVTrKC1ozzMwvePU1XSA0mwUlavIOFYBHhxKRIzJnEAZUaysQ7D2csJxIsaKOrwuMzKihkzBWpv_HVt1eWCvdM4CoW1wEDXH2tcKQLbksoysHO6dYTNTO9GFxEo%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_01.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "9ba26abdd9bbc9ed3740cb228d38987872a721fb166d76d52c2abc97553c849a",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Hasır/örgü sarkıt lambalar, duvarda yedi adet soyut tablo, köşede saksıda yapraklı bitki, yuvarlak ahşap sehpa, örgülü ahşap kollu koltuklar ve arka bölümde minderli sedir oturma alanı görülüyor.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "İç mekânın tek köşesini gösterir; tezgâh ve müşteri ana kapısı bu karede görünmüyor.",
+        "Ölçek ve duvar uzunlukları fotoğraftan çıkarılmadı."
+      ]
+    },
+    {
+      "id": "cups-profile-02",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICemru5_wE",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICemru5_wE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CPL2dLCXOQ3pCFEIA3aOuF1q-9h3TIA1Okblxv-HXPONdMwfAxKHO0vT1rDB2yB44uvigMHpWeQamPhxYtfMJk4HtpI21pqjj4fIm4qaaGQgdS6_gML-uxhwOHUhJhhiwGIN3RTVw%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_02.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "83811bf13eea29b2f4ca8645e69d56cd91c0fb91ebd2520188a95ac861159819",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "tezgah",
+        "dekor",
+        "aydinlatma"
+      ],
+      "observation": "Ön yüzünde siyah kabartma The Cups Coffee House yazısı bulunan açık renk servis tezgâhı, üzerinde siyah kahve değirmeni ve beyaz espresso makinesi, tavanda üç kubbe/küre sarkıt lamba ve arkada koyu doğramalı pencere ile hasır sarkıtlar görülüyor.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Tezgâhın tam uzunluğu ve arkasındaki hazırlık alanı yerleşimi görünmüyor.",
+        "Mekânın toplam planı ve müşteri girişi bu karede yer almıyor."
+      ]
+    },
+    {
+      "id": "cups-profile-03",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3M-4wAE",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICe3M-4wAE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CMoj7L-jfzJ3i_L97eRhhFEAG4kr1lzuH3xtlXknUyl8e7TKgJ-JSRjYfwQowf5OBP3dnUfnZ77fRRRrQyqD2cLWMykrUWXTs6mYJS_rOvob1uIQ-q18_u110vNldX1BVJ6D6-w%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_03.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "8d452bce1c3ea2f8953d98da4643293031c00cd898b8c879376b7f3021c5d3c7",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "giris",
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Siyah metal çerçeveli cam bölme ve açık cam kanatlı iç kapı, arkasında kemerli niş raflar, uzun ahşap masa ve hazeran sırtlı sandalyeler, hasır sarkıt, tavanda ray spotlar ve saksı bitkisi görülüyor.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Görünen kapı iç bölme kapısıdır; sokaktan gelen müşteri ana girişi değildir.",
+        "Oda boyutları ve masa ölçüleri fotoğraftan belirlenemedi."
+      ]
+    },
+    {
+      "id": "cups-profile-04",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3I_NiwE",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICe3I_NiwE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CMV7RBMq27Y-1dBoK0tOFrIBhJfw2OWtf-mEst6XeZiP9lU3IIYIy8cBUzAkXlIvjlUEE5U44YJI0qN5_m6lu48SmudLOyEJze13oeFaJCmpbU6mUhL-ZzRMP2mzGlscepdmIAE%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_04.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-08",
+      "sha256": "028a08a6b87326de39e0e2374105db2c9946ad2e890e8342ce363f2f07b34ad7",
+      "duplicate_of": "gm-photo-cups-01",
+      "duplicate_reason": "same_photo_id",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "giris",
+        "cephe",
+        "dekor",
+        "teras",
+        "aydinlatma"
+      ],
+      "observation": "Mevcut dış cephe kapak fotoğrafı (gm-photo-cups-01) ile aynı görüntü içeriği; katkı profilinde tekrar kayıt olarak yer alıyor.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "cups-profile-05",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3I_NCw",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICe3I_NCw!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CNVl07NN2X0gp6qsufeKpB3Bqdf-Ed5EhhViOfI7yT2TVkRO4MvJFk6XCYU2ILNXo-5MyyJBIKqbCDU5aAs2T7-Unx0ljAitNi3TOYDqGIV__Hczf-3rpVa2WBamsJ0xjnAEDkK%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_05.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "9ba26abdd9bbc9ed3740cb228d38987872a721fb166d76d52c2abc97553c849a",
+      "duplicate_of": "cups-profile-01",
+      "duplicate_reason": "same_image_content_or_verified_alias",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "cups-profile-01 iç mekân oturma köşesi fotoğrafıyla aynı görüntü içeriği; farklı bağlantı/kimlikle tekrar kayıt.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "cups-profile-06",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3I_NkgE",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICe3I_NkgE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CPf7DybpQwCOmu_i_thj4XeadyeU6hFerBZOAWOKXNXHlefrwwTPtyq_68Wej9B8lYHaYEH-iB-H_F327Ygp7QEEtDWFGTcedOUm0RM18lujZVZnJbXEtwF1ArcKu7dps87xfy4Lg%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_06.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "83811bf13eea29b2f4ca8645e69d56cd91c0fb91ebd2520188a95ac861159819",
+      "duplicate_of": "cups-profile-02",
+      "duplicate_reason": "same_image_content_or_verified_alias",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "tezgah",
+        "dekor",
+        "aydinlatma"
+      ],
+      "observation": "cups-profile-02 servis tezgâhı ve espresso makinesi fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "cups-profile-07",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3I-8Pg",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICe3I-8Pg!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-COLi3fNxjiqOClwoKHouXTE3MOjg3h05oxGPB9678VsjDCfPn1kRc7MBNA3RsB5iYgskqL2tCivg504mC5k2QoBGgvFt7oqXM7SXiub_BxRkBHiwWpsnwRYpGyeJbGpkjLn0GDe%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_07.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "8d452bce1c3ea2f8953d98da4643293031c00cd898b8c879376b7f3021c5d3c7",
+      "duplicate_of": "cups-profile-03",
+      "duplicate_reason": "same_image_content_or_verified_alias",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "giris",
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "cups-profile-03 cam bölmeli iç oda fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "cups-profile-08",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3I-siQE",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICe3I-siQE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CNV72ztOKUY3FAmuV-3_9KbDXp2pWcAPzigv22i0zeSNqTddnAiTfYdZejgBb0eXkw3wmDVJnjfhNIKauSDekCuaJsHN4t4LQVKuiaLzOn4H1X5x2DF1I3Qr3g-NEi69VZ1emi8%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_08.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "83811bf13eea29b2f4ca8645e69d56cd91c0fb91ebd2520188a95ac861159819",
+      "duplicate_of": "cups-profile-02",
+      "duplicate_reason": "same_image_content_or_verified_alias",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "tezgah",
+        "dekor",
+        "aydinlatma"
+      ],
+      "observation": "cups-profile-02 servis tezgâhı ve espresso makinesi fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "cups-profile-09",
+      "cafe_id": "cups",
+      "cafe_name": "The Cups Coffee House Ümitköy",
+      "photo_id": "CIHM0ogKEICAgICe3I-cDQ",
+      "source_photo_url": "https://www.google.com/maps/contrib/108511744348149640568/photos/@39.895753,32.705472,3a,75y,90t/data=!3m7!1e2!3m5!1sCIHM0ogKEICAgICe3I-cDQ!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CPO4egHP9zlORIY_7NQy0yd8MCzxHx0IyDFb6hq8IgFwmb7jh5VJ3PlYC5gxy0GNmk9oWjMkki7Vy3Mf988s9A9Nr5vtFrKvez3acO-9sQA7dcS55XDjAJ-re-axpvuyuqokfGQ%3Dw365-h486-k-no!7i1512!8i2016!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/108511744348149640568/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/cups_ek_09.jpg",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-09",
+      "sha256": "9ba26abdd9bbc9ed3740cb228d38987872a721fb166d76d52c2abc97553c849a",
+      "duplicate_of": "cups-profile-01",
+      "duplicate_reason": "same_image_content_or_verified_alias",
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "cups-profile-01 iç mekân oturma köşesi fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+      "branch_status": "The Cups Coffee House Ümitköy — Mutlukent1950.SkNo4",
+      "limits": [
+        "Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."
+      ]
+    },
+    {
+      "id": "deluna-profile-01",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhAG1O-bNYyiuFpvT46jJ8wY",
+      "source_photo_url": "https://www.google.com/maps/contrib/100136009605657698043/photos/@39.895581,32.705655,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhAG1O-bNYyiuFpvT46jJ8wY!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-COD27slQHsO0LFio6iiej_YeO-zoG19uZoXuT_pmTW1HqmqM5jZuN342l4YXwZV7O7bDJ5ue0dv5ErrVOrOuvXmg9BULpPgYhaUqhTDhGejBfDxBynQh9VNArpQlGPZhhdWgq6OvuvGflI%3Dw365-h486-k-no!7i3000!8i4000!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/100136009605657698043/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/deluna_ek_01.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "71bfc9d339e3ce1e56ee983272ed65259c4d9409124fad4d11ec33b5d6b9a485",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "mobilya"
+      ],
+      "observation": "Ahşap masa yüzeyi üzerinde siyah servis tepsileri, üç fincan kahve, tatlı kâsesi ve Deluna logolu servis kâğıdı görülüyor.",
+      "branch_status": "DeLuna Cafe — Mutlukent1950.SkNo12",
+      "limits": [
+        "Yakın çekim masa üstü sunum fotoğrafıdır; mekân geometrisi, duvarlar ve oturma düzeni görünmüyor."
+      ]
+    },
+    {
+      "id": "deluna-profile-02",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhAop1ULaRy8H7EOoq8JrwCx",
+      "source_photo_url": "https://www.google.com/maps/contrib/100136009605657698043/photos/@39.895581,32.705655,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhAop1ULaRy8H7EOoq8JrwCx!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CMbcERBSvOTnWk5YYaqXZP8CV8ofcdNHwZ6IQ82fZWeJKswlHFvQEwUg5t7SQC81h7LsPgpomR9ZLdZktiZO9RwY9CJZ-460e8AGby5Ufa9WxOfgMbSBj5CEZ7Rqt-Fl2fmKozUWHZluUI5%3Dw365-h273-k-no!7i4000!8i3000!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/100136009605657698043/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/deluna_ek_02.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "fc71bbb2fd5782dba5293dbd3f774b727cb9463741f51ff4872ce0764712de16",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Ahşap parke zemin üzerinde iki bambu/hasır örgülü koltuk, desenli kırlentler, koyu gövdeli yuvarlak sehpa, duvarda üç yuvarlak hasır çerçeveli ayna, sağda yarım ay kabartmalı ışıklı duvar panosu ve iki büyük dokulu ahşap vazo görülüyor.",
+      "branch_status": "DeLuna Cafe — Mutlukent1950.SkNo12",
+      "limits": [
+        "İç salonun tek duvarını gösterir; ana giriş ve teras bu karede görünmüyor.",
+        "Mobilya ve duvar ölçüleri belirsizdir."
+      ]
+    },
+    {
+      "id": "deluna-profile-03",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhBM088xFwm-2_6MO97E1o2p",
+      "source_photo_url": "https://www.google.com/maps/contrib/100136009605657698043/photos/@39.895581,32.705655,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhBM088xFwm-2_6MO97E1o2p!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CNRVnh9WDbrLt_j7ErCmKcV4SzqvuquK11AFL_FyQvX5068qgIIuB13qipdioIHAMYJrNsIBC3BuURNXC63GKHyg1PI0mW9YcsJKsQAG2OPkhJSWIE6b9VXRcp5UoKrTN_a1ERjvqBTbxzd%3Dw365-h273-k-no!7i4000!8i3000!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/100136009605657698043/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/deluna_ek_03.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "347d5493b18bbb9a14331480f1b5a37a7ba9efc4917ddde3e0b300284bc930c8",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "tezgah",
+        "dekor",
+        "aydinlatma"
+      ],
+      "observation": "Desenli karo zemin önünde yuvarlak açık renk servis tezgâhı ucu ve menü kartı, yanında üç bölmeli ahşap servis/peçete dolabı, duvarda beş yuvarlak hasır ayna ve iki sıra dokulu hasır duvar sepeti, tavanda gömme spotlar ve sağda koyu mermer görünümlü tuvalet kapısı görülüyor.",
+      "branch_status": "DeLuna Cafe — Mutlukent1950.SkNo12",
+      "limits": [
+        "Tezgâhın yalnız sağ ön kenarı görünüyor; tam tezgâh uzunluğu ve arkası görünmüyor.",
+        "Kat planı ve geçiş genişlikleri ölçülmemiştir."
+      ]
+    },
+    {
+      "id": "deluna-profile-04",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhAyVqy2q0sKEMMKb7FJzYRM",
+      "source_photo_url": "https://www.google.com/maps/contrib/100136009605657698043/photos/@39.895581,32.705655,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhAyVqy2q0sKEMMKb7FJzYRM!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CMzkjE-uOF3n3md71_tYT91i0Uohp_Fi6SwyoSW1ElU351SbuoDlFftClRlxAuZQhUs2YK4KTLsaVl_lUpBIy5w8OOxgEWY_jbPR34Wa5tMgE2DC_Icjkjq8togkKIA0ZHgw6ugvG4FLkwO%3Dw365-h486-k-no!7i3000!8i4000!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/100136009605657698043/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/deluna_ek_04.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "3f7be5aa878c891b9466e2dec3ae25f40b42ffc32cb484174904b7d5f8a26c44",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "teras",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Ön planda ahşap parke üzerinde bambu koltuklar ve yuvarlak sehpa, duvarda ay ve kuş temalı tablo ile hasır aynalar; ahşap çerçeveli geniş geçiş açıklığının ötesinde desenli karo zeminli, cam çatılı/cepheli bahçe odası, hasır sarkıtlar ve açık renk masa/sandalyeler görülüyor.",
+      "branch_status": "DeLuna Cafe — Mutlukent1950.SkNo12",
+      "limits": [
+        "İç salon ile camlı bahçe bölümü arasındaki geçişi gösterir; sokak cephesi ve dış kapı belirsizdir.",
+        "Ölçek ve kesin oda boyutları bilinmiyor."
+      ]
+    },
+    {
+      "id": "deluna-profile-05",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhAzxL0t9_kfwXHNfcBjJRSE",
+      "source_photo_url": "https://www.google.com/maps/contrib/100136009605657698043/photos/@39.895581,32.705655,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhAzxL0t9_kfwXHNfcBjJRSE!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-CNMkdPxxDtwY670WlU0CCQKSU0Z0x-iIDTTM5htx-el4rH0X64hNORkyC6oVYf3byJZIsSI1UzlLmj-r5VyW4tWM2OrDY1IilsqznjdMNO2_orN9bnIqDShLrKtn687LwuKcPniV9fObSY%3Dw365-h486-k-no!7i3000!8i4000!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/100136009605657698043/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/deluna_ek_05.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "9af4c32c0a6ad72327bbd088f5302116652e4c303b6bea03f6f10033b1846069",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor",
+        "teras",
+        "oturma",
+        "mobilya",
+        "aydinlatma"
+      ],
+      "observation": "Ön planda koyu mermer görünümlü şömine sekisi, ahşap köşe rafında dekoratif figürler, duvarda metal Atatürk silüeti panosu ve şömine maşa takımı; sağda desenli karo zeminli camlı bahçe odasında ağaç gövdesi çevresindeki sarı ışıklı yuvarlak ahşap eleman, örgü sarkıt ve ahşap kolluklu koltuklar görülüyor.",
+      "branch_status": "DeLuna Cafe — Mutlukent1950.SkNo12",
+      "limits": [
+        "İç duvar detayı ile arka plandaki bahçe odasını gösterir; sokak girişi görünmüyor.",
+        "Gerçek mesafeler ve yükseklikler ölçülmemiştir."
+      ]
+    },
+    {
+      "id": "deluna-profile-06",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhBSj3ApvIJ-x94oig9zzq10",
+      "source_photo_url": "https://www.google.com/maps/contrib/100136009605657698043/photos/@39.895581,32.705655,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhBSj3ApvIJ-x94oig9zzq10!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-COlHGipWP0Pbcp93RLMv7ewZbFRRQT1Mt963q4PJLK-zKwUdaHallk59iMhunnXNyY0NgW-nQYIFihQG1bkIVUwKrlQx5azOGE03jIgorM8mxldg4vs2X3fP07U9aVcSPOzUq8LznGAQog%3Dw365-h486-k-no!7i3000!8i4000!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/100136009605657698043/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/deluna_ek_06.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "ed49baf9facebb1b4dd3120e9ec19f93d667a39b20daf124278e64d2afd67ac0",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "mobilya"
+      ],
+      "observation": "Ahşap masa üzerinde siyah tepsi, Deluna yazılı servis kâğıdı ve tiramisu sunumu yakın plan görülüyor.",
+      "branch_status": "DeLuna Cafe — Mutlukent1950.SkNo12",
+      "limits": [
+        "Yakın çekim ürün fotoğrafıdır; mekânsal yerleşim, duvarlar ve mobilya düzeni hakkında bilgi vermez."
+      ]
+    },
+    {
+      "id": "deluna-profile-07",
+      "cafe_id": "deluna",
+      "cafe_name": "DeLuna Cafe",
+      "photo_id": "CIABIhBhWLyfTnhiZ8rqcAD50b99",
+      "source_photo_url": "https://www.google.com/maps/contrib/100136009605657698043/photos/@39.895581,32.705655,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhBhWLyfTnhiZ8rqcAD50b99!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs%2FAAjk-COGtnZIpdD64qmgsdMadaoaNgDgbJgtcatLjAZj7MookWuig4de5BDj3n3olwu6zuO-RAN6gJ_s_wjhK3JmOWuHwnuBSdYcU77HNNpGeZwcjREosB4Ksx3NyziD2791CuMlmDuBQ4EYMwb7%3Dw365-h486-k-no!7i3000!8i4000!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "source_profile_url": "https://maps.google.com/maps/contrib/100136009605657698043/photos",
+      "local_file": "kaynaklar/google_maps/derin_arastirma/deluna_ek_07.jpg",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "sha256": "0bccd9643939dc45fc802cffdda1eb477241c2beeed2d91211dbfca8e2ac1a3b",
+      "duplicate_of": null,
+      "duplicate_reason": null,
+      "previous_reference": false,
+      "visually_reviewed": true,
+      "categories": [
+        "dekor"
+      ],
+      "observation": "Sıcak ve soğuk içecekler ile mocktaillerin yer aldığı basılı Deluna Cafe menü sayfası; alt bölümde Self Servis ibaresi ve 06.07.2026 tarihli fiyat düzenlemesi notu görülüyor.",
+      "branch_status": "DeLuna Cafe — Mutlukent1950.SkNo12",
+      "limits": [
+        "Basılı menü sayfası fotoğrafıdır; fiziksel mekân geometrisi veya kategori yerleşimi göstermez."
+      ]
+    }
+  ]
+}

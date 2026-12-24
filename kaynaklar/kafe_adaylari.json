@@ -1,0 +1,363 @@
+[
+  {
+    "id": "bam",
+    "name": "Bam Board Game Cafe",
+    "address": "Mutlukent Mah., 1950. Sokak No:9, Çankaya",
+    "lat": 39.8955262,
+    "lon": 32.705428,
+    "coordinate_source_url": "https://www.openstreetmap.org/node/14515567719",
+    "coordinate_license": "ODbL-1.0",
+    "coordinate_status": "osm_poi_not_entrance",
+    "membership_status": "poi_inside_entrance_unknown",
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/14515567719",
+        "title": "OpenStreetMap BAM POI",
+        "claim": "Kafe adı, POI koordinatı, No:9; düğümde giriş etiketi yok."
+      },
+      {
+        "url": "https://www.bamboardgame.com/contact-3",
+        "title": "BAM resmî iletişim",
+        "claim": "No:9 adresi ve +90 554 689 84 20 telefonu."
+      },
+      {
+        "url": "https://www.bamboardgame.com/",
+        "title": "BAM resmî site",
+        "claim": "Kutu oyunu kütüphanesi bulunan kafe; ölçekli mimari plan yok."
+      },
+      {
+        "url": "https://www.instagram.com/bamcafe_/",
+        "title": "BAM Instagram",
+        "claim": "Resmî sitenin kaynak HTML içindeki bağlantısı; görseller ölçüm veya geometri kaynağı yapılmadı."
+      },
+      {
+        "url": "https://www.google.com/maps/@39.895454,32.705432,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICV5MqehQE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhT-bq_dtvKaofB3-iqfwzU80tzsAOwizRbYlpP4h30JHnXnVmduyqPsNxjvXmu06Y2fSeEDP4jxWiQiQWoZ8UkX430ZTfyKivu5TD6cOI61z4WKrwS0_2EDLGXbALMQ27ipMPjVg%3Dw86-h86-k-no!7i1080!8i1080?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "title": "Google Maps fotoğrafı — Bam Board Game Cafe",
+        "claim": "Ahşap masa yüzeyi, ahşap BAM harfleri, renkli oyun kutusu siluetleri ve cam kupalar. Fotoğraf tarihi 2023-12."
+      }
+    ],
+    "official_url": "https://www.bamboardgame.com/",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bam%20Board%20Game%20Cafe%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A9%2C%20%C3%87ankaya%20Ankara",
+    "photos_url": "https://www.google.com/maps/@39.895454,32.705432,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICV5MqehQE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhT-bq_dtvKaofB3-iqfwzU80tzsAOwizRbYlpP4h30JHnXnVmduyqPsNxjvXmu06Y2fSeEDP4jxWiQiQWoZ8UkX430ZTfyKivu5TD6cOI61z4WKrwS0_2EDLGXbALMQ27ipMPjVg%3Dw86-h86-k-no!7i1080!8i1080?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=39.8955262,32.705428",
+    "entrance_status": "belirsiz_olculmedi",
+    "notes": "Ahşap masa yüzeyi, ahşap BAM harfleri, renkli oyun kutusu siluetleri ve cam kupalar. Google Maps kaydı incelendi; güncel saha teyidi yok. Tekil Maps fotoğrafı incelendi; tüm kullanıcı galerisi taranmadı. Ölçeksiz model haritaya yerleştirilmedi; gerçek kapı bilinmiyor. Fotoğraf 3D dokuya gömülmedi.",
+    "reference_status": {
+      "giris": "incelenen_fotografta_gorunmuyor",
+      "cephe": "incelenen_fotografta_gorunmuyor",
+      "dekor": "foto_incelendi_olceksiz_model_observed",
+      "teras": "incelenen_fotografta_gorunmuyor",
+      "tezgah": "incelenen_fotografta_gorunmuyor",
+      "oturma": "incelenen_fotografta_gorunmuyor",
+      "mobilya": "foto_incelendi_olceksiz_model_partial",
+      "aydinlatma": "incelenen_fotografta_gorunmuyor"
+    },
+    "missing_shots": [
+      "Giriş ve cephenin tamamını gösteren fotoğraf bulunamadı.",
+      "Teras, oturma düzeni, tezgâh ve tavan aydınlatması bu fotoğrafta görünmüyor.",
+      "Masa ayakları ve gerçek ölçüleri bilinmiyor.",
+      "En az bir yatay referans uzunluğu ve kapıya bağlı ölçü zinciri gerekli; hiçbir model fotoğraftan metre ölçeğine kalibre edilmedi."
+    ],
+    "alias_of": null,
+    "photos_status": "tekil_google_maps_fotografi_incelendi_olceksiz_model",
+    "street_view_status": "viewer_query_only_coverage_not_verified",
+    "poi_distance_m_approx": 26.409,
+    "photo_source_ids": [
+      "gm-photo-bam-01"
+    ],
+    "photo_appearance_asset": "modeller/bam_gorsel.glb"
+  },
+  {
+    "id": "cups",
+    "name": "The Cups Coffee House Ümitköy",
+    "address": "Mutlukent Mah., 1950. Sokak No:4, Çankaya",
+    "lat": 39.8953474,
+    "lon": 32.7049467,
+    "coordinate_source_url": "https://www.openstreetmap.org/node/12783536476",
+    "coordinate_license": "ODbL-1.0",
+    "coordinate_status": "osm_poi_not_entrance",
+    "membership_status": "poi_outside_entrance_boundary_unresolved",
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/12783536476",
+        "title": "OpenStreetMap cups POI",
+        "claim": "cups etiketi ve koordinat; kapı konumu değil."
+      },
+      {
+        "url": "https://www.thecupscoffee.com/iletisim",
+        "title": "The Cups resmî iletişim",
+        "claim": "Ümitköy şubesi No:4 ve 0312 236 36 50."
+      },
+      {
+        "url": "https://www.karma-works.com/the-cups",
+        "title": "Karmaworks proje sahibi portföyü",
+        "claim": "Ümitköy The Cups projesi için 2022, tamamlanmış proje, 240 m² beyanı; ölçekli plan değil."
+      },
+      {
+        "url": "https://www.google.com/maps/@39.895753,32.705472,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICe3I_NiwE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Wj_lQk1ZzUREFDuKHY8-LTHqadWoseokYmw1q_PKzkwH_hPJYN0uQNHqjtGH3Iulm7Ok-3v1fp9oARLISBB0qGRiCPuZzan5n0lPe_C0qf4sbhIgSFx4w2pJYNwfvBt0nxl2rfu%3Dw86-h114-k-no!7i1512!8i2016?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "title": "Google Maps fotoğrafı — The Cups Coffee House Ümitköy",
+        "claim": "Açık renk cephe, siyah doğramalar, üç çizgili tente, kabartma yazı, duvar aplikleri ve yükseltilmiş ön sahanlık. Fotoğraf tarihi 2022-09."
+      }
+    ],
+    "official_url": "https://www.thecupscoffee.com/iletisim",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Cups%20Coffee%20House%20%C3%9Cmitk%C3%B6y%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A4%2C%20%C3%87ankaya%20Ankara",
+    "photos_url": "https://www.google.com/maps/@39.895753,32.705472,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICe3I_NiwE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Wj_lQk1ZzUREFDuKHY8-LTHqadWoseokYmw1q_PKzkwH_hPJYN0uQNHqjtGH3Iulm7Ok-3v1fp9oARLISBB0qGRiCPuZzan5n0lPe_C0qf4sbhIgSFx4w2pJYNwfvBt0nxl2rfu%3Dw86-h114-k-no!7i1512!8i2016?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=39.8953474,32.7049467",
+    "entrance_status": "belirsiz_olculmedi",
+    "notes": "Açık renk cephe, siyah doğramalar, üç çizgili tente, kabartma yazı, duvar aplikleri ve yükseltilmiş ön sahanlık. Google Maps kaydı incelendi; güncel saha teyidi yok. Tekil Maps fotoğrafı incelendi; tüm kullanıcı galerisi taranmadı. Ölçeksiz model haritaya yerleştirilmedi; gerçek kapı bilinmiyor. Fotoğraf 3D dokuya gömülmedi.",
+    "reference_status": {
+      "giris": "foto_incelendi_olceksiz_model_partial",
+      "cephe": "foto_incelendi_olceksiz_model_observed",
+      "dekor": "foto_incelendi_olceksiz_model_observed",
+      "teras": "foto_incelendi_olceksiz_model_partial",
+      "tezgah": "incelenen_fotografta_gorunmuyor",
+      "oturma": "incelenen_fotografta_gorunmuyor",
+      "mobilya": "incelenen_fotografta_gorunmuyor",
+      "aydinlatma": "foto_incelendi_olceksiz_model_observed"
+    },
+    "missing_shots": [
+      "Tezgâh, oturma alanı ve iç mobilya bu fotoğrafta görünmüyor.",
+      "2022 görünümünün güncelliği, ana giriş, eşik/basamak ve tabela ölçüleri teyit edilmeli.",
+      "En az bir yatay referans uzunluğu ve kapıya bağlı ölçü zinciri gerekli; hiçbir model fotoğraftan metre ölçeğine kalibre edilmedi."
+    ],
+    "alias_of": null,
+    "photos_status": "tekil_google_maps_fotografi_incelendi_olceksiz_model",
+    "street_view_status": "viewer_query_only_coverage_not_verified",
+    "poi_distance_m_approx": 61.231,
+    "photo_source_ids": [
+      "gm-photo-cups-01"
+    ],
+    "photo_appearance_asset": "modeller/cups_gorsel.glb"
+  },
+  {
+    "id": "bikavanoz",
+    "name": "Cafe Bi’Kavanoz",
+    "address": "Mutlukent Mah., Mutluköy Sitesi, 1950. Sokak No:8, Çankaya",
+    "lat": 39.895745,
+    "lon": 32.705703,
+    "coordinate_source_url": "https://tesekkurvar.com/firma/cafe-bikavanoz",
+    "coordinate_license": "unknown_do_not_use_for_geometry",
+    "coordinate_status": "secondary_directory_discovery_only",
+    "membership_status": "historical_google_maps_permanently_closed",
+    "sources": [
+      {
+        "url": "https://www.instagram.com/cafebikavanoz/",
+        "title": "Cafe Bi’Kavanoz işletme profili",
+        "claim": "Erişilen HTML meta açıklamasında işletme adı ve 03122363607 telefonu bulunuyor; adres/kapı ve görseller doğrulanmadı."
+      },
+      {
+        "url": "https://tesekkurvar.com/firma/cafe-bikavanoz",
+        "title": "TeşekkürVar otomatik rehber kaydı",
+        "claim": "No:8 adresi ve keşif koordinatı; işletme tarafından sahiplenilmediğini bildiriyor; bireysel veri kökeni belirsiz."
+      },
+      {
+        "url": "https://dugun.com/soz-nisan-mekanlari/ankara/bikavanoz-cafe",
+        "title": "Düğün.com mekân kaydı",
+        "claim": "No:8 adresini destekler; fotoğraf galerisi var, modelleme izni yok."
+      },
+      {
+        "url": "https://www.google.com/maps/@39.895642,32.705598,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIC_2paMtgE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WioYrrxf1x-ykdWweH3V4l28P6Qe-8bQcGxQoKiQ-ZeZstlTDOFILHG9nOdYyYVnMawsoBxL8YuWKF1nO_kx_-nhQ0SE1lWoJ4-BQi_Gi61EI43LgEpwsFiOJL0BuweTe0KopoO0A%3Dw129-h86-k-no!7i7008!8i4672?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "title": "Google Maps fotoğrafı — Özge Köktürk",
+        "claim": "Camlı bahçe bölümü, krem tavan kirişleri, küçük sıcak ışıklar, çiçek desenli sırtlı krem sandalyeler ve ahşap üstlü ayaklı masalar. Fotoğraf tarihi 2025-01."
+      }
+    ],
+    "official_url": "https://www.instagram.com/cafebikavanoz/",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bi%E2%80%99Kavanoz%20Mutlukent%20Mah.%2C%20Mutluk%C3%B6y%20Sitesi%2C%201950.%20Sokak%20No%3A8%2C%20%C3%87ankaya%20Ankara",
+    "photos_url": "https://www.google.com/maps/@39.895642,32.705598,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIC_2paMtgE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WioYrrxf1x-ykdWweH3V4l28P6Qe-8bQcGxQoKiQ-ZeZstlTDOFILHG9nOdYyYVnMawsoBxL8YuWKF1nO_kx_-nhQ0SE1lWoJ4-BQi_Gi61EI43LgEpwsFiOJL0BuweTe0KopoO0A%3Dw129-h86-k-no!7i7008!8i4672?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=39.895745,32.705703",
+    "entrance_status": "belirsiz_olculmedi",
+    "notes": "Camlı bahçe bölümü, krem tavan kirişleri, küçük sıcak ışıklar, çiçek desenli sırtlı krem sandalyeler ve ahşap üstlü ayaklı masalar. Google Maps kaydı kalıcı olarak kapalı; model Ocak 2025 fotoğrafındaki tarihî görünümü temsil eder. Tekil Maps fotoğrafı incelendi; tüm kullanıcı galerisi taranmadı. Ölçeksiz model haritaya yerleştirilmedi; gerçek kapı bilinmiyor. Fotoğraf 3D dokuya gömülmedi.",
+    "reference_status": {
+      "giris": "incelenen_fotografta_gorunmuyor",
+      "cephe": "incelenen_fotografta_gorunmuyor",
+      "dekor": "foto_incelendi_olceksiz_model_observed",
+      "teras": "foto_incelendi_olceksiz_model_partial",
+      "tezgah": "incelenen_fotografta_gorunmuyor",
+      "oturma": "foto_incelendi_olceksiz_model_observed",
+      "mobilya": "foto_incelendi_olceksiz_model_observed",
+      "aydinlatma": "foto_incelendi_olceksiz_model_observed"
+    },
+    "missing_shots": [
+      "Dış cephe, müşteri ana girişi ve tezgâh bu fotoğrafta görünmüyor.",
+      "Fotoğraf tarihîdir; aynı işletmenin şu an faal olduğu söylenemez.",
+      "Masa/sandalye ölçüleri ve aydınlatma ayrıntıları ek açı istiyor.",
+      "En az bir yatay referans uzunluğu ve kapıya bağlı ölçü zinciri gerekli; hiçbir model fotoğraftan metre ölçeğine kalibre edilmedi."
+    ],
+    "alias_of": null,
+    "photos_status": "tekil_google_maps_fotografi_incelendi_olceksiz_model",
+    "street_view_status": "viewer_query_only_coverage_not_verified",
+    "poi_distance_m_approx": 41.674,
+    "photo_source_ids": [
+      "gm-photo-bikavanoz-01"
+    ],
+    "photo_appearance_asset": "modeller/bikavanoz_gorsel.glb",
+    "business_status": "google_maps_permanently_closed_not_field_verified"
+  },
+  {
+    "id": "deluna",
+    "name": "DeLuna Cafe",
+    "address": "Mutlukent Mah., Mutluköy Sitesi, 1950. Sokak No:12, Çankaya",
+    "lat": 39.89555,
+    "lon": 32.705613,
+    "coordinate_source_url": "https://tesekkurvar.com/firma/deluna-cafe",
+    "coordinate_license": "unknown_do_not_use_for_geometry",
+    "coordinate_status": "secondary_directory_discovery_only",
+    "membership_status": "candidate_inside_poi_entrance_unknown",
+    "sources": [
+      {
+        "url": "https://www.instagram.com/delunacafe/",
+        "title": "DeLunaCafe işletme profili",
+        "claim": "Erişilen HTML meta açıklaması işletme adını ve 0312 235 7393 telefonunu doğruluyor; adres ve giriş geometrisi değil."
+      },
+      {
+        "url": "https://tesekkurvar.com/firma/deluna-cafe",
+        "title": "TeşekkürVar otomatik rehber kaydı",
+        "claim": "No:12 adresi ve keşif koordinatı; sahiplenilmemiş kayıt, bireysel veri kökeni belirsiz."
+      },
+      {
+        "url": "https://www.tripadvisor.com.tr/Restaurant_Review-g298656-d19070905-Reviews-DeLuna_Cafe-Ankara.html",
+        "title": "Tripadvisor DeLuna kaydı",
+        "claim": "No:12 adresi; kayıt doğrulanmamış. Girişte ay biçimli koltuk anlatımı bir keşif ipucu; mevcut hali ve konumu doğrulanmadı."
+      },
+      {
+        "url": "https://www.google.com/maps/@39.895581,32.705655,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhC6AdIJf286AirIFKYSn4Fq!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhJmfG7JCZOQSYS8uAjNE4iOMmiorB825w-61UbRf41D1zh3BrTPJ0214BLOXrS_DeSP6EBVtkRzuGd4xqQsTWc51ziaZS9Wn4Htll0ZUMGFZYGDA1HSWAgptN6KYsrOmJKumOlOEzkdLud%3Dw86-h114-k-no!7i3000!8i4000?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "title": "Google Maps fotoğrafı — Gaye Yanar",
+        "claim": "Camlı bahçe odası, desenli karo zemin, örgü sarkıtlar, gövde çevresinde yuvarlak ahşap oturma ve örgülü ahşap koltuklar. Fotoğraf tarihi 2026-11."
+      }
+    ],
+    "official_url": "https://www.instagram.com/delunacafe/",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=DeLuna%20Cafe%20Mutlukent%20Mah.%2C%20Mutluk%C3%B6y%20Sitesi%2C%201950.%20Sokak%20No%3A12%2C%20%C3%87ankaya%20Ankara",
+    "photos_url": "https://www.google.com/maps/@39.895581,32.705655,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhC6AdIJf286AirIFKYSn4Fq!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhJmfG7JCZOQSYS8uAjNE4iOMmiorB825w-61UbRf41D1zh3BrTPJ0214BLOXrS_DeSP6EBVtkRzuGd4xqQsTWc51ziaZS9Wn4Htll0ZUMGFZYGDA1HSWAgptN6KYsrOmJKumOlOEzkdLud%3Dw86-h114-k-no!7i3000!8i4000?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=39.89555,32.705613",
+    "entrance_status": "belirsiz_olculmedi",
+    "notes": "Camlı bahçe odası, desenli karo zemin, örgü sarkıtlar, gövde çevresinde yuvarlak ahşap oturma ve örgülü ahşap koltuklar. Google Maps kaydı incelendi; güncel saha teyidi yok. Tekil Maps fotoğrafı incelendi; tüm kullanıcı galerisi taranmadı. Ölçeksiz model haritaya yerleştirilmedi; gerçek kapı bilinmiyor. Fotoğraf 3D dokuya gömülmedi.",
+    "reference_status": {
+      "giris": "foto_incelendi_olceksiz_model_partial",
+      "cephe": "incelenen_fotografta_gorunmuyor",
+      "dekor": "foto_incelendi_olceksiz_model_observed",
+      "teras": "foto_incelendi_olceksiz_model_partial",
+      "tezgah": "incelenen_fotografta_gorunmuyor",
+      "oturma": "foto_incelendi_olceksiz_model_observed",
+      "mobilya": "foto_incelendi_olceksiz_model_observed",
+      "aydinlatma": "foto_incelendi_olceksiz_model_observed"
+    },
+    "missing_shots": [
+      "Tezgâh ve dış cephe bu fotoğrafta görünmüyor.",
+      "Cam açıklığın ana müşteri girişiyle ilişkisi ve gerçek dünya kapı noktası bilinmiyor.",
+      "Koltuk arka/yan detayları, lamba çapı, duvar/zemin ölçüleri ve tüm oda çevresi bilinmiyor.",
+      "En az bir yatay referans uzunluğu ve kapıya bağlı ölçü zinciri gerekli; hiçbir model fotoğraftan metre ölçeğine kalibre edilmedi."
+    ],
+    "alias_of": null,
+    "photos_status": "tekil_google_maps_fotografi_incelendi_olceksiz_model",
+    "street_view_status": "viewer_query_only_coverage_not_verified",
+    "poi_distance_m_approx": 20.312,
+    "photo_source_ids": [
+      "gm-photo-deluna-01"
+    ],
+    "photo_appearance_asset": "modeller/deluna_gorsel.glb"
+  },
+  {
+    "id": "toast_roast",
+    "name": "Toast & Roast",
+    "address": "Mutlukent Mah., 1950. Sokak No:7, Çankaya",
+    "lat": null,
+    "lon": null,
+    "coordinate_source_url": null,
+    "coordinate_license": "unknown_do_not_use_for_geometry",
+    "coordinate_status": "no_coordinate",
+    "membership_status": "unresolved_address_only_historical_risk",
+    "sources": [
+      {
+        "url": "https://www.tumisyeri.com/toast-roast-0312-235-07-05",
+        "title": "Tümİşyeri rehber kaydı",
+        "claim": "No:7 adresi ve 0312 235 07 05 telefonu; birincil doğrulama yok."
+      },
+      {
+        "url": "https://restaurantguru.com/ToastandRoast-Ankara",
+        "title": "Restaurant Guru rehber kaydı",
+        "claim": "Aynı adres; görünen yorumlar 6–7 yıllık, güncel faaliyet kanıtı sayılmadı."
+      }
+    ],
+    "official_url": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Toast%20%26%20Roast%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A7%2C%20%C3%87ankaya%20Ankara",
+    "photos_url": "https://www.google.com/maps/search/?api=1&query=Toast%20%26%20Roast%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A7%2C%20%C3%87ankaya%20Ankara",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=39.895371,32.705662",
+    "entrance_status": "belirsiz_olculmedi",
+    "notes": "Güncel birincil kaynak, açık lisanslı konum veya giriş bulunamadı. Tarihî/yer değiştirmiş/kapanmış işletme olasılığı var. Tabela kontrolü yapılana kadar daire içi kafe sayısına katma. Google Maps bağlantısı ad/adres aramasıdır; fotoğraflar sekmesini kullanıcı açmalıdır. Street View bağlantısı yakın panorama aramasıdır; kapsam, çekim tarihi ve kapıya görüş doğrulanmadı. Hiçbir fotoğraf modelleme için izinli kabul edilmedi.",
+    "reference_status": {
+      "giris": "eksik_saha_cekimi_gerekli",
+      "cephe": "eksik_saha_cekimi_gerekli",
+      "teras": "eksik_saha_cekimi_gerekli",
+      "tezgah": "eksik_saha_cekimi_gerekli",
+      "oturma": "eksik_saha_cekimi_gerekli",
+      "mobilya": "eksik_saha_cekimi_gerekli",
+      "aydinlatma": "eksik_saha_cekimi_gerekli",
+      "dekor": "eksik_saha_cekimi_gerekli"
+    },
+    "missing_shots": [
+      "Kaldırımdan gerçek müşteri kapısına kesintisiz yaklaşım videosu ve kapının GPS konumunu kaydet.",
+      "Kapı net geçiş genişliğini, eşik yüksekliğini, basamak/rampa ölçülerini ve kaldırımın en dar geçişini ölç.",
+      "Cepheyi karşıdan ve iki yandan, yanında metre veya ölçü çubuğu ile çek.",
+      "Teras ve iç mekânın dört köşesinden; kapı, tezgâh ve oturma alanı ilişkisi görünecek biçimde çek.",
+      "Bir masa ve sandalyeyi ön/yan/arka açıdan çek; yükseklik, en ve derinliklerini ölç.",
+      "Lamba çapını ve zeminden yüksekliğini; duvar, tavan ve dekor konumlarını ölç.",
+      "İç mekânın kenar ve köşegen ölçülerini al; fotoğrafların 3D modelleme ve oyunda kullanımı için hak sahibinin iznini kaydet."
+    ],
+    "alias_of": null,
+    "photos_status": "maps_search_link_only_photo_tab_not_verified",
+    "street_view_status": "viewer_query_only_coverage_not_verified",
+    "poi_distance_m_approx": null
+  },
+  {
+    "id": "lamas_historical",
+    "name": "Lamas Bistro&Cafe (olası eski kayıt)",
+    "address": "Mutlukent Mah., 1950. Sokak No:4, Çankaya",
+    "lat": null,
+    "lon": null,
+    "coordinate_source_url": null,
+    "coordinate_license": "unknown_do_not_use_for_geometry",
+    "coordinate_status": "historical_address_only",
+    "membership_status": "possible_alias_not_separate_active_cafe",
+    "sources": [
+      {
+        "url": "https://www.kahvaltidanevar.com/lamas-bistrocafe-cankaya-ankara/",
+        "title": "Kahvaltıda Ne Var tarihli kayıt",
+        "claim": "13 Temmuz 2021 tarihli No:4 kaydı, telefon 0312 236 36 50; The Cups resmî iletişimindeki adres/telefonla aynı."
+      },
+      {
+        "url": "https://www.thecupscoffee.com/iletisim",
+        "title": "The Cups resmî iletişim",
+        "claim": "Güncel birincil sitede aynı No:4 ve telefon The Cups adıyla listelenir."
+      }
+    ],
+    "official_url": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Lamas%20Bistro%26Cafe%20%28olas%C4%B1%20eski%20kay%C4%B1t%29%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A4%2C%20%C3%87ankaya%20Ankara",
+    "photos_url": "https://www.google.com/maps/search/?api=1&query=Lamas%20Bistro%26Cafe%20%28olas%C4%B1%20eski%20kay%C4%B1t%29%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A4%2C%20%C3%87ankaya%20Ankara",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=39.895371,32.705662",
+    "entrance_status": "belirsiz_olculmedi",
+    "notes": "Ad/adres birleştirmesi araştırma hipotezidir; işletme devri teyit edilmedi. Ayrı faal kafe olarak sayma. Google Maps bağlantısı ad/adres aramasıdır; fotoğraflar sekmesini kullanıcı açmalıdır. Street View bağlantısı yakın panorama aramasıdır; kapsam, çekim tarihi ve kapıya görüş doğrulanmadı. Hiçbir fotoğraf modelleme için izinli kabul edilmedi.",
+    "reference_status": {
+      "giris": "eksik_saha_cekimi_gerekli",
+      "cephe": "eksik_saha_cekimi_gerekli",
+      "teras": "eksik_saha_cekimi_gerekli",
+      "tezgah": "eksik_saha_cekimi_gerekli",
+      "oturma": "eksik_saha_cekimi_gerekli",
+      "mobilya": "eksik_saha_cekimi_gerekli",
+      "aydinlatma": "eksik_saha_cekimi_gerekli",
+      "dekor": "eksik_saha_cekimi_gerekli"
+    },
+    "missing_shots": [
+      "Kaldırımdan gerçek müşteri kapısına kesintisiz yaklaşım videosu ve kapının GPS konumunu kaydet.",
+      "Kapı net geçiş genişliğini, eşik yüksekliğini, basamak/rampa ölçülerini ve kaldırımın en dar geçişini ölç.",
+      "Cepheyi karşıdan ve iki yandan, yanında metre veya ölçü çubuğu ile çek.",
+      "Teras ve iç mekânın dört köşesinden; kapı, tezgâh ve oturma alanı ilişkisi görünecek biçimde çek.",
+      "Bir masa ve sandalyeyi ön/yan/arka açıdan çek; yükseklik, en ve derinliklerini ölç.",
+      "Lamba çapını ve zeminden yüksekliğini; duvar, tavan ve dekor konumlarını ölç.",
+      "İç mekânın kenar ve köşegen ölçülerini al; fotoğrafların 3D modelleme ve oyunda kullanımı için hak sahibinin iznini kaydet."
+    ],
+    "alias_of": "cups",
+    "photos_status": "maps_search_link_only_photo_tab_not_verified",
+    "street_view_status": "viewer_query_only_coverage_not_verified",
+    "poi_distance_m_approx": null
+  }
+]

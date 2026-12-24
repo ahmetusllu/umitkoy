@@ -1,0 +1,11 @@
+﻿id,oncelik,hedef,gorev,kabul_kosulu,durum
+F01,P0,BAM kapısı,Müşteri kapısının eşiğini iki bina köşesine bağlayan mesafeleri ve kapı yönünü ölç; dışarıdan içeri tek video çek,Kaynaklı ortak door_anchor; kapı genişliği/yüksekliği ve eşik kotu,bekliyor
+F02,P0,1950. Sokak kaldırımı,Sokak-kaldırım-kapı hattında her 2 m ve her daralmada net geçiş genişliğini ölç,Ağaç/saksı/direk/masa dahil en dar geçiş belirli; bordür/rampa kotları mevcut,bekliyor
+F03,P0,BAM iç plan,"İzin al; en az bir yatay referans uzunluğu, duvarların uzunluğu ve yönleri, kapı açıklıkları ve sabit tezgâhı ölç",Ölçekli krokiyi kapı eşiğine bağlayan ölçü zinciri,bekliyor
+F04,P1,Dairedeki işletmeler,No:4/8/9/12 müşteri girişlerini ve güncel tabelaları kontrol et; girişlerin daireye göre yerini ölç,Eski adlar ayrılmış ve daire üyeliği kapı noktasına göre çözülmüş,bekliyor
+F05,P1,Ağaç ve bitkiler,"Daireyi dolaşıp her ağaç, çalı ve saksıyı sabit köşelere bağla; tür bilinmiyorsa belirsiz yaz","Konum, gövde/taç çapı; tahmini boylar açıkça işaretli",bekliyor
+F06,P1,Sokak objeleri,"Bank, lamba, kutu, tabela, bariyer, durak ve bisiklet parkını numaralı fotoğraflarla kaydet","Her obje tür, konum, boyut kaynağı ve kaldırım engeli ile kayıtlı",bekliyor
+F07,P1,BAM mobilya,"Sandalyenin ön, yan ve arka görünüşünü çek; oturum yüksekliği ve masa genişliğini ölç",İzinli fotoğraflar ve ölçülü obje listesi,bekliyor
+F08,P1,BAM aydınlatma,Lamba çapını ve zeminden yüksekliğini ölç; gündüz/gece genel görünüş çek,Yerleşim ve boyutlar; kişisel veri içermeyen izinli referans,bekliyor
+F09,P1,BAM cephe/teras,"Cephenin dik görünüşünü, saçak ve tabela ölçülerini, bahçe sınırı ve geçişleri kaydet","Cephe, teras ve bina kullanım sınırı ayrı ölçülmüş",bekliyor
+F10,P1,Yol bağlantıları,"1950. Sokak OSM iç uç noktasının gerçek devamını, isimsiz yolun adını ve kavşak/geçit durumunu kontrol et","Kesişim, çıkmaz veya özel geçiş durumu saha kaynağıyla belli",bekliyor

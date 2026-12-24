@@ -1,0 +1,686 @@
+{
+  "checked_at": "2026-12-24T12:40:08.090679+00:00",
+  "browser": "Chromium 161.0.8219.4",
+  "passed": true,
+  "checks_count": 99,
+  "checks": [
+    {
+      "name": "deluna_actual_meshes_rendered",
+      "passed": true,
+      "details": {
+        "calls": 277,
+        "triangles": 23622
+      }
+    },
+    {
+      "name": "deluna_uploader_displayed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_uncalibrated_world_position_null",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_eight_categories",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_giris_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 16,
+        "hidden": true
+      }
+    },
+    {
+      "name": "deluna_giris_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_cephe_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "deluna_cephe_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_dekor_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 44,
+        "hidden": true
+      }
+    },
+    {
+      "name": "deluna_dekor_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_teras_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 62,
+        "hidden": true
+      }
+    },
+    {
+      "name": "deluna_teras_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_tezgah_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "deluna_tezgah_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_oturma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 20,
+        "hidden": true
+      }
+    },
+    {
+      "name": "deluna_oturma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_mobilya_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 33,
+        "hidden": true
+      }
+    },
+    {
+      "name": "deluna_mobilya_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_aydinlatma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 88,
+        "hidden": true
+      }
+    },
+    {
+      "name": "deluna_aydinlatma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_glb_downloaded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "deluna_glb_structure_and_provenance",
+      "passed": true,
+      "details": {
+        "file": "modeller/deluna_gorsel.glb",
+        "bytes": 1294212,
+        "meshes": 263,
+        "source_id": "gm-photo-deluna-01",
+        "source_uploader": "Gaye Yanar",
+        "sha256": "226082511d3f571767ca49e155c3c3980990351f0f20e92f8eb1de1993d78b1d",
+        "metric_calibrated": false
+      }
+    },
+    {
+      "name": "deluna_source_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_actual_meshes_rendered",
+      "passed": true,
+      "details": {
+        "calls": 153,
+        "triangles": 2758
+      }
+    },
+    {
+      "name": "cups_uploader_displayed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_uncalibrated_world_position_null",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_eight_categories",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_giris_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 27,
+        "hidden": true
+      }
+    },
+    {
+      "name": "cups_giris_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_cephe_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 6,
+        "hidden": true
+      }
+    },
+    {
+      "name": "cups_cephe_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_dekor_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 15,
+        "hidden": true
+      }
+    },
+    {
+      "name": "cups_dekor_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_teras_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 89,
+        "hidden": true
+      }
+    },
+    {
+      "name": "cups_teras_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_tezgah_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "cups_tezgah_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_oturma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "cups_oturma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_mobilya_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "cups_mobilya_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_aydinlatma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 6,
+        "hidden": true
+      }
+    },
+    {
+      "name": "cups_aydinlatma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_glb_downloaded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cups_glb_structure_and_provenance",
+      "passed": true,
+      "details": {
+        "file": "modeller/cups_gorsel.glb",
+        "bytes": 422896,
+        "meshes": 143,
+        "source_id": "gm-photo-cups-01",
+        "source_uploader": "The Cups Coffee House Ümitköy",
+        "sha256": "bf5b24f36ce9cf65ba015abb9c5420cb46fba01b405b31d935102803fc99e778",
+        "metric_calibrated": false
+      }
+    },
+    {
+      "name": "cups_source_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_actual_meshes_rendered",
+      "passed": true,
+      "details": {
+        "calls": 179,
+        "triangles": 14390
+      }
+    },
+    {
+      "name": "bikavanoz_uploader_displayed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_uncalibrated_world_position_null",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_eight_categories",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_giris_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bikavanoz_giris_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_cephe_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bikavanoz_cephe_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_dekor_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 1,
+        "hidden": true
+      }
+    },
+    {
+      "name": "bikavanoz_dekor_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_teras_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 49,
+        "hidden": true
+      }
+    },
+    {
+      "name": "bikavanoz_teras_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_tezgah_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bikavanoz_tezgah_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_oturma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 108,
+        "hidden": true
+      }
+    },
+    {
+      "name": "bikavanoz_oturma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_mobilya_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 108,
+        "hidden": true
+      }
+    },
+    {
+      "name": "bikavanoz_mobilya_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_aydinlatma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 12,
+        "hidden": true
+      }
+    },
+    {
+      "name": "bikavanoz_aydinlatma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_glb_downloaded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bikavanoz_glb_structure_and_provenance",
+      "passed": true,
+      "details": {
+        "file": "modeller/bikavanoz_gorsel.glb",
+        "bytes": 783920,
+        "meshes": 170,
+        "source_id": "gm-photo-bikavanoz-01",
+        "source_uploader": "Özge Köktürk",
+        "sha256": "a1871316a51a92d8868cae2ca1f0fd6732b9c230ae3fd8016cc2f9ab6a703d0c",
+        "metric_calibrated": false
+      }
+    },
+    {
+      "name": "bikavanoz_source_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_actual_meshes_rendered",
+      "passed": true,
+      "details": {
+        "calls": 21,
+        "triangles": 2262
+      }
+    },
+    {
+      "name": "bam_uploader_displayed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_uncalibrated_world_position_null",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_eight_categories",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_giris_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bam_giris_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_cephe_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bam_cephe_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_dekor_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 19,
+        "hidden": true
+      }
+    },
+    {
+      "name": "bam_dekor_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_teras_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bam_teras_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_tezgah_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bam_tezgah_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_oturma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bam_oturma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_mobilya_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 1,
+        "hidden": true
+      }
+    },
+    {
+      "name": "bam_mobilya_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_aydinlatma_geometry_matches_evidence",
+      "passed": true,
+      "details": {
+        "meshes": 0,
+        "hidden": false
+      }
+    },
+    {
+      "name": "bam_aydinlatma_only_selected_category_visible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_glb_downloaded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bam_glb_structure_and_provenance",
+      "passed": true,
+      "details": {
+        "file": "modeller/bam_gorsel.glb",
+        "bytes": 195576,
+        "meshes": 20,
+        "source_id": "gm-photo-bam-01",
+        "source_uploader": "Bam Board Game Cafe",
+        "sha256": "0bef20798a20752b713c6583d98c93a98ee78b49812753e3fd4b107d3684f74e",
+        "metric_calibrated": false
+      }
+    },
+    {
+      "name": "bam_source_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "closed_business_is_explicitly_historical",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mobile_model_view_no_horizontal_overflow",
+      "passed": true,
+      "details": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "no_photo_view_javascript_errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all_photo_view_resources_loaded",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "no_external_network_needed_for_photo_models",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "two_customer_and_two_business_photos",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_counter_invented",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "exports": [
+    {
+      "file": "modeller/deluna_gorsel.glb",
+      "bytes": 1294212,
+      "meshes": 263,
+      "source_id": "gm-photo-deluna-01",
+      "source_uploader": "Gaye Yanar",
+      "sha256": "226082511d3f571767ca49e155c3c3980990351f0f20e92f8eb1de1993d78b1d",
+      "metric_calibrated": false
+    },
+    {
+      "file": "modeller/cups_gorsel.glb",
+      "bytes": 422896,
+      "meshes": 143,
+      "source_id": "gm-photo-cups-01",
+      "source_uploader": "The Cups Coffee House Ümitköy",
+      "sha256": "bf5b24f36ce9cf65ba015abb9c5420cb46fba01b405b31d935102803fc99e778",
+      "metric_calibrated": false
+    },
+    {
+      "file": "modeller/bikavanoz_gorsel.glb",
+      "bytes": 783920,
+      "meshes": 170,
+      "source_id": "gm-photo-bikavanoz-01",
+      "source_uploader": "Özge Köktürk",
+      "sha256": "a1871316a51a92d8868cae2ca1f0fd6732b9c230ae3fd8016cc2f9ab6a703d0c",
+      "metric_calibrated": false
+    },
+    {
+      "file": "modeller/bam_gorsel.glb",
+      "bytes": 195576,
+      "meshes": 20,
+      "source_id": "gm-photo-bam-01",
+      "source_uploader": "Bam Board Game Cafe",
+      "sha256": "0bef20798a20752b713c6583d98c93a98ee78b49812753e3fd4b107d3684f74e",
+      "metric_calibrated": false
+    }
+  ],
+  "metric_calibrated": false,
+  "real_entrance_route_verified": false
+}

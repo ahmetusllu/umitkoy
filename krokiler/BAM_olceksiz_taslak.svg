@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<title>BAM veri toplama şeması — ölçeksiz, kat planı değildir</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#b88d44"/></marker></defs>
+<rect width="1200" height="660" fill="#f6f3e9"/>
+<g font-family="Arial,sans-serif" fill="#294c40">
+<text x="50" y="56" font-size="14" letter-spacing="2">PİLOT / BAM BOARD GAME CAFE</text>
+<text x="50" y="102" font-size="30" font-weight="bold">Ölçeksiz ilişki taslağı</text>
+<text x="50" y="135" font-size="16">Kutular oda biçimini, yönü, mesafeyi veya alanı temsil etmez. Gerçek kat planı değildir.</text>
+<g fill="#e8e7d8" stroke="#aab8a3"><rect x="50" y="210" width="220" height="142" rx="10"/><rect x="340" y="210" width="220" height="142" rx="10"/><rect x="630" y="210" width="220" height="142" rx="10"/><rect x="920" y="210" width="230" height="142" rx="10"/></g>
+<g font-size="19" text-anchor="middle"><text x="160" y="249">Sokak ekseni</text><text x="450" y="249">Kaldırım / bahçe</text><text x="740" y="249">Müşteri kapısı</text><text x="1035" y="249">İç mekân</text></g>
+<g font-size="14" text-anchor="middle" fill="#727e6b"><text x="160" y="282">OSM kaydı var</text><text x="160" y="309">Kenar ve kot ölçülmedi</text><text x="450" y="282">Yerleşim bilinmiyor</text><text x="450" y="309">Net geçişi ölç</text><text x="740" y="282">Konum ve yön bilinmiyor</text><text x="740" y="309">Eşik + açıklık ölç</text><text x="1035" y="282">Ölçek / yerleşim yok</text><text x="1035" y="309">Çevre + köşegen ölç</text></g>
+<g stroke="#b88d44" fill="none" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a)"><path d="M280 280H327"/><path d="M570 280H617"/><path d="M860 280H907"/></g>
+<rect x="50" y="405" width="1100" height="160" rx="10" fill="#efead8"/>
+<text x="75" y="438" font-size="17" font-weight="bold">Ortak kapı noktası: henüz bilinmiyor</text>
+<text x="75" y="471" font-size="15">İç ve dış sahne aynı ölçülmüş eşik kimliğine bağlanmalı. İki boş koordinat eşit sayılıp doğrulama geçemez.</text>
+<text x="75" y="503" font-size="15">Mobilya, raf, tezgâh ve lamba yerleşimi için izinli fotoğraf ve kapıya bağlı ölçüler gerekiyor.</text>
+<text x="75" y="535" font-size="15">Saha görevleri: F01 kapı · F02 geçiş · F03 iç plan · F07 mobilya · F08 lamba · F09 cephe / teras</text>
+<text x="50" y="614" font-size="13">Kaynak: OSM node 14515567719 + bamboardgame.com · Çizim: veri toplama şeması, 24.12.2026</text>
+</g></svg>

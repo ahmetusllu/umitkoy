@@ -1,0 +1,122 @@
+{
+  "checked_at": "2026-12-24T12:39:51.201341+00:00",
+  "browser": "Chromium 161.0.8219.4",
+  "renderer": "WebGL2 via SwiftShader, headless functional check; no hardware performance claim",
+  "passed": true,
+  "checks_count": 18,
+  "checks": [
+    {
+      "name": "webgl_scene_rendered",
+      "passed": true,
+      "details": {
+        "calls": 67,
+        "triangles": 7328
+      }
+    },
+    {
+      "name": "correct_3d_building_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pilot_label_marks_poi_not_door",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "four_additional_candidate_cards",
+      "passed": true,
+      "details": 4
+    },
+    {
+      "name": "four_inspected_google_photos_are_direct_links",
+      "passed": true,
+      "details": 4
+    },
+    {
+      "name": "hiding_assumptions_disables_walk",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "plan_tab_displays_metric_svg",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "walk_starts_at_designed_station",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "keyboard_advances_walk",
+      "passed": true,
+      "details": 0.35
+    },
+    {
+      "name": "browser_201_capsule_positions_clear",
+      "passed": true,
+      "details": {
+        "samples": 201,
+        "collisions": 0,
+        "total": 22.884487190670107
+      }
+    },
+    {
+      "name": "walk_stops_with_missing_real_door_notice",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual_interior_route_still_unverified",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "walk_cannot_continue_through_unknown_door",
+      "passed": true,
+      "details": {
+        "mode": "walk",
+        "plan": false,
+        "showDesign": true,
+        "progress": 22.884487190670107,
+        "routeLength": 22.884487190670107,
+        "camera": [
+          -18.273478,
+          1.8,
+          -18.70195
+        ]
+      }
+    },
+    {
+      "name": "walk_exit_restores_overview",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mobile_no_horizontal_overflow",
+      "passed": true,
+      "details": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "no_javascript_or_console_errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all_local_resources_loaded",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "no_external_media_or_cdn_requests",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "field_verified": false,
+  "real_door_to_interior_route_verified": false
+}

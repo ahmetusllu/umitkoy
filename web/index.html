@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mutlukent / Saha Atlası</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header><a class="brand" href="./"><span class="brand-icon">◎</span> saha<span>atlası</span></a><div class="project">MUTLUKENT <span>/</span> 1950. SOKAK</div><span class="stage">İLK KAYNAK TESLİMİ</span><a class="report" href="../inceleme.md" target="_blank">İnceleme raporu ↗</a></header>
+<main>
+  <aside>
+    <div class="eyebrow">ANKARA · ÇANKAYA</div>
+    <h1>Bir sokak.<br>100 metrelik dünya.</h1>
+    <p class="intro">Gerçek sokaktan oyun sahnesine.<br>Kaynaklı izler, açıkça işaretli eksikler.</p>
+    <div class="stats"><div><b>02</b><span>yol parçası</span></div><div><b>09</b><span>bina izi</span></div><div><b>01</b><span>içerideki POI</span></div></div>
+    <section class="pilot"><div class="section-title"><span>PİLOT ADAYI</span><span class="pill">OSM + resmî adres</span></div><h2>BAM Board Game Cafe</h2><p>1950. Sokak No:9 · Merkezden 26,4 m</p><div class="note">Nokta işletmeyi gösterir. Gerçek müşteri kapısı henüz belirlenmedi.</div><div id="pilot-links" class="links"></div></section>
+    <section><div class="section-title"><span>FOTOĞRAFTAN 3D</span><span class="pill">4 görsel model</span></div><p class="tiny">Google Maps fotoğraflarından cephe, dekor, teras, mobilya ve aydınlatma çalışmaları. Ölçeksiz; görünmeyen bölümler eksik işaretli.</p><a href="model-inceleme.html" class="download">Fotoğraf modellerini aç <span>↗</span></a><a href="fotograf-arsivi.html" class="download">Fotoğraf arşivini aç <span>↗</span></a></section>
+    <section><div class="section-title"><span>ROTA DURUMU</span><span class="dot amber"></span></div><ol class="route"><li><i>1</i><div><b>Sokak → kaldırım</b><small>Genişlik, bordür ve kot ölçülecek</small></div></li><li><i>2</i><div><b>Kaldırım → gerçek kapı</b><small>Kapı konumu ve bahçe geçişi eksik</small></div></li><li><i>3</i><div><b>Kapı → iç mekân</b><small>Ölçekli plan ve ortak eşik noktası eksik</small></div></li></ol><button id="walk" class="primary">Teknik yürüyüşü dene <span>→</span></button><p class="tiny">Yalnız öneri kaldırım bandında. Gerçek kafe girişi rotası henüz doğrulanmadı.</p></section>
+    <section><div class="section-title"><span>DİĞER KAYITLAR</span><span class="muted">saha kontrolü</span></div><div id="candidates"></div></section>
+    <section><a class="download" href="../bolge.geojson" download>GeoJSON indir <span>↓</span></a><a class="download" href="../kafe_envanteri.csv" download>Kafe envanteri <span>↓</span></a><a class="download" href="../saha_gorevleri.csv" download>Ölçüm ve çekim görevleri <span>↓</span></a></section>
+  </aside>
+  <div class="workspace">
+    <div class="workspace-toolbar"><div class="tabs" role="tablist" aria-label="Görünüm"><button id="view3d" class="active" role="tab" aria-selected="true">3D önizleme</button><button id="viewplan" role="tab" aria-selected="false">Üstten plan</button></div><label class="toggle"><input type="checkbox" id="design" checked> Tasarım katmanları</label><button class="reset" id="reset">Görünümü sıfırla ↺</button></div>
+    <div class="viewport"><div id="canvas-host" aria-label="Metre ölçeğinde etkileşimli sokak önizlemesi"></div><div id="plan" hidden><img src="../bolge_plani.svg" alt="Kuzeyi ve metre ölçeğini gösteren, daireye kırpılmış bölge planı"></div><div class="scene-label"><div><span class="dot green"></span> 50 m YARIÇAP</div><p>39.895371 N<br>32.705662 E</p></div><div class="compass">K<span>↑</span></div><div class="assumption-label" id="assumption">Önizleme varsayımları: yol 6 m · kaldırım 1,5 m · kütle yüksekliği 6 m · düz zemin</div><div id="callout" class="callout"><span>●</span><div><b>BAM Board Game Cafe</b><small>İşletme noktası · kapı konumu değil</small></div></div><div id="walk-hud" hidden><b>Teknik yürüyüş · tasarım bandı</b><p>W / ↑ ileri · S / ↓ geri · A / D bakış</p><div class="progress"><div id="progress-fill"></div></div><small id="walk-progress">0 / 22,9 m</small><p id="walk-end" hidden>Saha istasyonu. Gerçek kapı ve iç mekân rotası için ölçü gerekiyor.</p><button id="walk-exit">Üst görünüme dön</button></div><div class="legend"><span><i class="line"></i>OSM yol ekseni</span><span><i class="square"></i>Bina izi</span><span><i class="square design"></i>Tasarım bandı</span><span><i class="circle"></i>Kafe POI</span></div><div class="gestures" id="gestures">Sürükle: döndür &nbsp;·&nbsp; Tekerlek: yaklaş</div><div id="loading">Sahne hazırlanıyor…</div></div>
+    <footer><span>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · ODbL 1.0</span><span>Kayıt yok ≠ sahada yok <span class="sep">|</span> Kapı ve iç plan: saha verisi bekleniyor</span></footer>
+  </div>
+</main>
+<script type="module" src="sahne.js"></script>
+</body></html>

@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-24T12:12:58.114585+00:00",
+  "source_kind": "Google Maps individual public photographs visually inspected",
+  "user_instruction": "Kullanıcı son talimatıyla Google Maps fotoğraflarının model görsel referansı olmasını istedi.",
+  "metric_calibrated": false,
+  "unit_scale_to_metres": null,
+  "world_transform": null,
+  "model_scope": "Ölçeksiz görsel varlıklar ve görünen ilişkiler; gerçek ölçülü kat planı veya harita yerleşimi değildir.",
+  "source_photos_embedded_in_model_textures": false,
+  "licence_note": "Google fotoğraflarına açık lisans atanmadı. Atıf ve tarih tutulur; kaynak fotoğrafları model dokusu yapılmadı.",
+  "categories": {
+    "giris": "Giriş",
+    "cephe": "Cephe",
+    "dekor": "Dekor",
+    "teras": "Teras",
+    "tezgah": "Tezgâh",
+    "oturma": "Oturma",
+    "mobilya": "Mobilya",
+    "aydinlatma": "Aydınlatma"
+  },
+  "cafes": [
+    {
+      "id": "deluna",
+      "name": "DeLuna Cafe",
+      "summary": "Camlı bahçe odası, desenli karo zemin, örgü sarkıtlar, gövde çevresinde yuvarlak ahşap oturma ve örgülü ahşap koltuklar.",
+      "business_status": "Google Maps kaydı incelendi; güncel saha teyidi yok.",
+      "source": {
+        "id": "gm-photo-deluna-01",
+        "provider": "Google Maps",
+        "photo_url": "https://www.google.com/maps/@39.895581,32.705655,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhC6AdIJf286AirIFKYSn4Fq!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhJmfG7JCZOQSYS8uAjNE4iOMmiorB825w-61UbRf41D1zh3BrTPJ0214BLOXrS_DeSP6EBVtkRzuGd4xqQsTWc51ziaZS9Wn4Htll0ZUMGFZYGDA1HSWAgptN6KYsrOmJKumOlOEzkdLud%3Dw86-h114-k-no!7i3000!8i4000?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "place_url": "https://www.google.com/maps/search/?api=1&query=DeLuna%20Cafe%20Mutlukent%20Mah.%2C%20Mutluk%C3%B6y%20Sitesi%2C%201950.%20Sokak%20No%3A12%2C%20%C3%87ankaya%20Ankara",
+        "local_reference": "kaynaklar/google_maps/deluna_referans.jpg",
+        "sha256": "52b7ac172a2763538cc982d23fbe4ccc80a018be5c4bee5bfdaec20226d3e342",
+        "uploader": "Gaye Yanar",
+        "uploader_type": "customer",
+        "photo_label_date": "2026-11",
+        "capture_date_label": "2026-11",
+        "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+        "inspection_status": "visually_inspected",
+        "source_coverage": "one_public_cover_photo_not_entire_gallery"
+      },
+      "categories": {
+        "giris": {
+          "status": "partial",
+          "modelled": true,
+          "description": "Arka cam bölmede kapı biçimli açıklıklar ve kulplar görülüyor. Bunların sokaktaki müşteri ana girişi olduğu bilinmiyor.",
+          "source_ids": [
+            "gm-photo-deluna-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "cephe": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "dekor": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Desenli gri/kremsi karo, ağaç gövdesi çevresinde yuvarlak ahşap eleman ve sarı ışık halkası görülüyor; bitki türü belirsiz.",
+          "source_ids": [
+            "gm-photo-deluna-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "teras": {
+          "status": "partial",
+          "modelled": true,
+          "description": "Koyu metal çerçeveli camlı bahçe hacmi ve üst kirişler görülüyor; tüm parsel/teras çevresi bilinmiyor.",
+          "source_ids": [
+            "gm-photo-deluna-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "tezgah": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "oturma": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Ön planda alçak ahşap koltuklar ve yuvarlak sehpa, sağ/arkada açık renk döşemeli oturma grupları görülüyor.",
+          "source_ids": [
+            "gm-photo-deluna-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "mobilya": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Ahşap kolluklu örgü yüzeyli koltuklar, açık renk minderler, yuvarlak ahşap sehpa ve açık renk yuvarlak masa yüzeyleri görülüyor.",
+          "source_ids": [
+            "gm-photo-deluna-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "aydinlatma": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Sıcak ışık veren örgü/hasır kubbemsi sarkıtlar ve ahşap halka içindeki sarı ışık görülüyor.",
+          "source_ids": [
+            "gm-photo-deluna-01"
+          ],
+          "real_dimensions_m": null
+        }
+      },
+      "missing": [
+        "Tezgâh ve dış cephe bu fotoğrafta görünmüyor.",
+        "Cam açıklığın ana müşteri girişiyle ilişkisi ve gerçek dünya kapı noktası bilinmiyor.",
+        "Koltuk arka/yan detayları, lamba çapı, duvar/zemin ölçüleri ve tüm oda çevresi bilinmiyor."
+      ],
+      "asset_file": "modeller/deluna_gorsel.glb",
+      "asset_scale_status": "uncalibrated_nominal_preview_units",
+      "measured_area_m2": null,
+      "world_transform": null
+    },
+    {
+      "id": "cups",
+      "name": "The Cups Coffee House Ümitköy",
+      "summary": "Açık renk cephe, siyah doğramalar, üç çizgili tente, kabartma yazı, duvar aplikleri ve yükseltilmiş ön sahanlık.",
+      "business_status": "Google Maps kaydı incelendi; güncel saha teyidi yok.",
+      "source": {
+        "id": "gm-photo-cups-01",
+        "provider": "Google Maps",
+        "photo_url": "https://www.google.com/maps/@39.895753,32.705472,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICe3I_NiwE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Wj_lQk1ZzUREFDuKHY8-LTHqadWoseokYmw1q_PKzkwH_hPJYN0uQNHqjtGH3Iulm7Ok-3v1fp9oARLISBB0qGRiCPuZzan5n0lPe_C0qf4sbhIgSFx4w2pJYNwfvBt0nxl2rfu%3Dw86-h114-k-no!7i1512!8i2016?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "place_url": "https://www.google.com/maps/place/The+Cups+Coffee+House+%C3%9Cmitk%C3%B6y/@39.895753,32.705472,17z/data=!3m1!4b1!4m6!3m5!1s0x14d339e8f7de9667:0x3001628b11f40c9c!8m2!3d39.895753!4d32.705472!16s%2Fg%2F11tcxmbw26",
+        "local_reference": "kaynaklar/google_maps/cups_referans.jpg",
+        "sha256": "028a08a6b87326de39e0e2374105db2c9946ad2e890e8342ce363f2f07b34ad7",
+        "uploader": "The Cups Coffee House Ümitköy",
+        "uploader_type": "business",
+        "photo_label_date": "2022-09",
+        "capture_date_label": "2022-08",
+        "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+        "inspection_status": "visually_inspected",
+        "source_coverage": "one_public_cover_photo_not_entire_gallery"
+      },
+      "categories": {
+        "giris": {
+          "status": "partial",
+          "modelled": true,
+          "description": "Sağ alt siyah çerçeveli cam açıklık ve açık kanat, ön sahanlık ve kot farkı görünüyor; güncel müşteri ana girişi ve dünya koordinatı teyitsiz.",
+          "source_ids": [
+            "gm-photo-cups-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "cephe": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Krem-beyaz duvar, siyah geniş cam doğramalar, üst cam ve siyah-beyaz çizgili tenteler görünüyor.",
+          "source_ids": [
+            "gm-photo-cups-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "dekor": {
+          "status": "observed",
+          "modelled": true,
+          "description": "The Cups / Coffee House yazısı, çizgili tente saçakları ve siyah ayırıcı görülüyor.",
+          "source_ids": [
+            "gm-photo-cups-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "teras": {
+          "status": "partial",
+          "modelled": true,
+          "description": "Dar yükseltilmiş ön sahanlık, alçak siyah ayırıcı ve sol çalı görülüyor; oturma mobilyası görünmüyor.",
+          "source_ids": [
+            "gm-photo-cups-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "tezgah": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "oturma": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "mobilya": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "aydinlatma": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Duvar üzerinde küçük koyu oval aplikler görülüyor; güç, ışık rengi ve gerçek ölçü bilinmiyor.",
+          "source_ids": [
+            "gm-photo-cups-01"
+          ],
+          "real_dimensions_m": null
+        }
+      },
+      "missing": [
+        "Tezgâh, oturma alanı ve iç mobilya bu fotoğrafta görünmüyor.",
+        "2022 görünümünün güncelliği, ana giriş, eşik/basamak ve tabela ölçüleri teyit edilmeli."
+      ],
+      "asset_file": "modeller/cups_gorsel.glb",
+      "asset_scale_status": "uncalibrated_nominal_preview_units",
+      "measured_area_m2": null,
+      "world_transform": null
+    },
+    {
+      "id": "bikavanoz",
+      "name": "Cafe Bi’Kavanoz",
+      "summary": "Camlı bahçe bölümü, krem tavan kirişleri, küçük sıcak ışıklar, çiçek desenli sırtlı krem sandalyeler ve ahşap üstlü ayaklı masalar.",
+      "business_status": "Google Maps kaydı kalıcı olarak kapalı; model Ocak 2025 fotoğrafındaki tarihî görünümü temsil eder.",
+      "source": {
+        "id": "gm-photo-bikavanoz-01",
+        "provider": "Google Maps",
+        "photo_url": "https://www.google.com/maps/@39.895642,32.705598,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIC_2paMtgE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WioYrrxf1x-ykdWweH3V4l28P6Qe-8bQcGxQoKiQ-ZeZstlTDOFILHG9nOdYyYVnMawsoBxL8YuWKF1nO_kx_-nhQ0SE1lWoJ4-BQi_Gi61EI43LgEpwsFiOJL0BuweTe0KopoO0A%3Dw129-h86-k-no!7i7008!8i4672?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "place_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bi%E2%80%99Kavanoz%20Mutlukent%20Mah.%2C%20Mutluk%C3%B6y%20Sitesi%2C%201950.%20Sokak%20No%3A8%2C%20%C3%87ankaya%20Ankara",
+        "local_reference": "kaynaklar/google_maps/bikavanoz_referans.jpg",
+        "sha256": "f47b606a2628d7f042c866a7d0910477ecfc2cc25bf57b009f2b83e84290c06e",
+        "uploader": "Özge Köktürk",
+        "uploader_type": "customer",
+        "photo_label_date": "2025-01",
+        "capture_date_label": "2025-01",
+        "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+        "inspection_status": "visually_inspected",
+        "source_coverage": "one_public_cover_photo_not_entire_gallery"
+      },
+      "categories": {
+        "giris": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "cephe": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "dekor": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Çiçek desenli kumaş, masa üzerinde ince yeşilimsi şerit ve camlı bahçe ilişkisi görülüyor.",
+          "source_ids": [
+            "gm-photo-bikavanoz-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "teras": {
+          "status": "partial",
+          "modelled": true,
+          "description": "Camla çevrili oturma bölümü ve dış bahçeye bakış görülüyor; tüm teras sınırı ve dış giriş bilinmiyor.",
+          "source_ids": [
+            "gm-photo-bikavanoz-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "tezgah": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "oturma": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Yan yana ahşap masa yüzeyleri etrafında karşılıklı sandalyeler görülüyor; toplam masa/sandalye sayısı çıkarılmadı.",
+          "source_ids": [
+            "gm-photo-bikavanoz-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "mobilya": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Krem çerçeveli oval/kavisli çiçek desenli sırtlar, koyu yeşilimsi oturumlar, krem ayaklı ahşap masalar görülüyor.",
+          "source_ids": [
+            "gm-photo-bikavanoz-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "aydinlatma": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Krem tavan kirişleri boyunca küçük sıcak beyaz ışık başlıkları görülüyor.",
+          "source_ids": [
+            "gm-photo-bikavanoz-01"
+          ],
+          "real_dimensions_m": null
+        }
+      },
+      "missing": [
+        "Dış cephe, müşteri ana girişi ve tezgâh bu fotoğrafta görünmüyor.",
+        "Fotoğraf tarihîdir; aynı işletmenin şu an faal olduğu söylenemez.",
+        "Masa/sandalye ölçüleri ve aydınlatma ayrıntıları ek açı istiyor."
+      ],
+      "asset_file": "modeller/bikavanoz_gorsel.glb",
+      "asset_scale_status": "uncalibrated_nominal_preview_units",
+      "measured_area_m2": null,
+      "world_transform": null
+    },
+    {
+      "id": "bam",
+      "name": "BAM Board Game Cafe",
+      "summary": "Ahşap masa yüzeyi, ahşap BAM harfleri, renkli oyun kutusu siluetleri ve cam kupalar.",
+      "business_status": "Google Maps kaydı incelendi; güncel saha teyidi yok.",
+      "source": {
+        "id": "gm-photo-bam-01",
+        "provider": "Google Maps",
+        "photo_url": "https://www.google.com/maps/@39.895454,32.705432,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICV5MqehQE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhT-bq_dtvKaofB3-iqfwzU80tzsAOwizRbYlpP4h30JHnXnVmduyqPsNxjvXmu06Y2fSeEDP4jxWiQiQWoZ8UkX430ZTfyKivu5TD6cOI61z4WKrwS0_2EDLGXbALMQ27ipMPjVg%3Dw86-h86-k-no!7i1080!8i1080?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+        "place_url": "https://www.google.com/maps/search/?api=1&query=Bam%20Board%20Game%20Cafe%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A9%2C%20%C3%87ankaya%20Ankara",
+        "local_reference": "kaynaklar/google_maps/bam_referans.jpg",
+        "sha256": "1322a58e8e9c82e7630405237c7e173dda7396e1966a63547bd9c25c3d5b9dee",
+        "uploader": "Bam Board Game Cafe",
+        "uploader_type": "business",
+        "photo_label_date": "2023-12",
+        "capture_date_label": "2023-12",
+        "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+        "inspection_status": "visually_inspected",
+        "source_coverage": "one_public_cover_photo_not_entire_gallery"
+      },
+      "categories": {
+        "giris": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "cephe": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "dekor": {
+          "status": "observed",
+          "modelled": true,
+          "description": "Ahşap BAM harfleri, dik oyun kutuları, masada kartlar ve iki cam kupa görünüyor.",
+          "source_ids": [
+            "gm-photo-bam-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "teras": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "tezgah": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "oturma": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        },
+        "mobilya": {
+          "status": "partial",
+          "modelled": true,
+          "description": "Damarları belirgin kahverengi masa üstü görünüyor; ayaklar ve tam kenarlar görünmüyor.",
+          "source_ids": [
+            "gm-photo-bam-01"
+          ],
+          "real_dimensions_m": null
+        },
+        "aydinlatma": {
+          "status": "not_visible",
+          "modelled": false,
+          "description": "İncelenen fotoğrafta görünmüyor; geometri üretilmedi.",
+          "source_ids": [],
+          "real_dimensions_m": null
+        }
+      },
+      "missing": [
+        "Giriş ve cephenin tamamını gösteren fotoğraf bulunamadı.",
+        "Teras, oturma düzeni, tezgâh ve tavan aydınlatması bu fotoğrafta görünmüyor.",
+        "Masa ayakları ve gerçek ölçüleri bilinmiyor."
+      ],
+      "asset_file": "modeller/bam_gorsel.glb",
+      "asset_scale_status": "uncalibrated_nominal_preview_units",
+      "measured_area_m2": null,
+      "world_transform": null
+    }
+  ]
+}

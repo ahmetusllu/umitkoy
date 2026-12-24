@@ -1,0 +1,150 @@
+{
+  "checked_at": "2026-12-24T12:36:26.114077+00:00",
+  "checks": [
+    {
+      "name": "every_feature_has_source",
+      "passed": true,
+      "details": 17
+    },
+    {
+      "name": "unique_feature_ids",
+      "passed": true,
+      "details": 17
+    },
+    {
+      "name": "all_located_geometries_valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ellipsoidal_radius_50m",
+      "passed": true,
+      "details": {
+        "min_m": 49.999999997225075,
+        "max_m": 50.00000000244884
+      }
+    },
+    {
+      "name": "every_geometry_clipped_to_circle",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "count_yol_ekseni",
+      "passed": true,
+      "details": 2
+    },
+    {
+      "name": "count_bina_izi",
+      "passed": true,
+      "details": 9
+    },
+    {
+      "name": "count_kafe_isletme_noktasi",
+      "passed": true,
+      "details": 1
+    },
+    {
+      "name": "count_yesil_alan",
+      "passed": true,
+      "details": 1
+    },
+    {
+      "name": "no_discovery_coordinates_in_map",
+      "passed": true,
+      "details": "Unlicensed discovery points are kept in inventory only"
+    },
+    {
+      "name": "actual_missing_dimensions_remain_null",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "missing_door_is_not_validated",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_invented_interior_area",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cut_road_ends_have_design_treatment",
+      "passed": true,
+      "details": 3
+    },
+    {
+      "name": "design_walk_capsule_clear_of_buildings",
+      "passed": true,
+      "details": {
+        "radius_m": 0.3,
+        "length_m": 22.884487190670107
+      }
+    },
+    {
+      "name": "design_walk_capsule_inside_proposed_band",
+      "passed": true,
+      "details": {
+        "outside_area_m2": 0.0
+      }
+    },
+    {
+      "name": "scene_axis_mapping",
+      "passed": true,
+      "details": {
+        "x": "east",
+        "y": "up",
+        "z": "south"
+      }
+    },
+    {
+      "name": "design_walk_101_sample_capsules",
+      "passed": true,
+      "details": 101
+    },
+    {
+      "name": "cafe_distance_consistent",
+      "passed": true,
+      "details": 26.409
+    },
+    {
+      "name": "six_inventory_records_not_six_confirmed_cafes",
+      "passed": true,
+      "details": 6
+    },
+    {
+      "name": "all_inventory_reference_categories_present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_inventory_door_coordinates_fabricated",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "snapshot_sha256",
+      "passed": true,
+      "details": "8caf6271a7f22d295b9b46a45e40009ac31eeaf902325ce568d3b9efdfa44929"
+    },
+    {
+      "name": "required_files_exist",
+      "passed": true,
+      "details": [
+        "bolge.geojson",
+        "bolge_plani.svg",
+        "kafe_envanteri.csv",
+        "pilot_sahne.json",
+        "inceleme.md",
+        "krokiler/BAM_olceksiz_taslak.svg",
+        "web/index.html"
+      ]
+    }
+  ],
+  "passed": true,
+  "checks_count": 24,
+  "field_verified": false,
+  "real_door_to_interior_route_verified": false,
+  "scope": "Saved map geometry, provenance and design-preview collision checks only; no claim of surveyed streets or verified cafe access"
+}

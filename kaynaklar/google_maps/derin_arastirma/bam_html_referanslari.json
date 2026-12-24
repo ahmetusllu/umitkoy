@@ -1,0 +1,14 @@
+{
+  "id": "bam",
+  "status": 200,
+  "url": "https://www.google.com/maps/search/?api=1&query=Bam%20Board%20Game%20Cafe%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A9%2C%20%C3%87ankaya%20Ankara",
+  "bytes": 230832,
+  "initial_state_offset": 106870,
+  "refs": {
+    "google_images": [
+      "https://lh3.googleusercontent.com/ogw/default-user=s83"
+    ],
+    "photo_ids": [],
+    "maps_photo_links": []
+  }
+}

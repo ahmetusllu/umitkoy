@@ -1,0 +1,14 @@
+{
+  "id": "cups",
+  "status": 200,
+  "url": "https://www.google.com/maps/place/The+Cups+Coffee+House+%C3%9Cmitk%C3%B6y/@39.895753,32.705472,17z/data=!3m1!4b1!4m6!3m5!1s0x14d339e8f7de9667:0x3001628b11f40c9c!8m2!3d39.895753!4d32.705472!16s%2Fg%2F11tcxmbw26",
+  "bytes": 228684,
+  "initial_state_offset": 106383,
+  "refs": {
+    "google_images": [
+      "https://lh3.googleusercontent.com/ogw/default-user=s83"
+    ],
+    "photo_ids": [],
+    "maps_photo_links": []
+  }
+}

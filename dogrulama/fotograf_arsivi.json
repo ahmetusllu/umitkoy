@@ -1,0 +1,95 @@
+{
+  "checked_at": "2026-12-24T12:39:39.730881+00:00",
+  "browser": "Chromium 161.0.8219.4",
+  "passed": true,
+  "checks_count": 13,
+  "checks": [
+    {
+      "name": "all_records_visually_reviewed",
+      "passed": true,
+      "details": {
+        "total": 25,
+        "reviewed": 25
+      }
+    },
+    {
+      "name": "all_unique_images_have_categories",
+      "passed": true,
+      "details": {
+        "unique": 16
+      }
+    },
+    {
+      "name": "initial_unique_cards_rendered",
+      "passed": true,
+      "details": {
+        "rendered": 16,
+        "expected": 16
+      }
+    },
+    {
+      "name": "all_unique_images_loaded",
+      "passed": true,
+      "details": {
+        "failed": []
+      }
+    },
+    {
+      "name": "cafe_filter_bam",
+      "passed": true,
+      "details": {
+        "rendered": 3,
+        "expected": 3
+      }
+    },
+    {
+      "name": "category_filter_tezgah",
+      "passed": true,
+      "details": {
+        "rendered": 4,
+        "expected": 4
+      }
+    },
+    {
+      "name": "show_duplicates_toggle",
+      "passed": true,
+      "details": {
+        "rendered": 25,
+        "expected": 25
+      }
+    },
+    {
+      "name": "modal_opens_on_click",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "modal_closes_on_button",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mobile_archive_no_horizontal_overflow",
+      "passed": true,
+      "details": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "no_archive_javascript_errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all_archive_resources_loaded",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "no_external_network_needed_for_archive",
+      "passed": true,
+      "details": []
+    }
+  ]
+}

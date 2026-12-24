@@ -1,0 +1,110 @@
+{
+  "responses": [
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!8m7!6i68!27m1!1i16735!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A1!8m7!6i184!27m1!1i11886!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A3!8m7!6i184!27m1!1i11887!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A4!8m19!6i185!27m4!1i158805!4i1!4i2!4i3!27m2!1i158811!3i0!27m2!1i158809!3i1!27m2!1i231283!3i2!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A5!8m7!6i187!27m1!1i64450!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A6!9j1798115213498!10i479!11m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i6409",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_0.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!8m2!33m1!3i47036193!11m2!1siw8ta6faM4OHwPAPn5S3qA0!7e81",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_1.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/pegman?authuser=0&hl=tr&gl=tr&pb=!1e1!3s2026-12-24T15%3A26%3A56.641%2B03%3A00!5m2!1siw8ta6faM4OHwPAPn5S3qA0!7e81",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "file": "bam_response_2.txt",
+      "bytes": 4310
+    },
+    {
+      "url": "https://www.google.com/maps/preview/passiveassist?authuser=0&hl=tr&gl=tr&pb=!1m13!2m12!1m3!1d3985.745607965194!2d32.705432!3d39.895454!2m3!1f0!2f0!3f0!3m2!1i1440!2i1000!4f13.1!3m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i312935!7m1!58b1!35m6!1i50!3m3!3b1!26b1!29b1!44e11",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "file": "bam_response_3.txt",
+      "bytes": 222
+    },
+    {
+      "url": "https://www.google.com/maps/preview/passiveassist?authuser=0&hl=tr&gl=tr&pb=!1m13!2m12!1m3!1d3985.745607965194!2d32.705432!3d39.895454!2m3!1f0!2f0!3f0!3m2!1i1440!2i1000!4f13.1!3m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i312935!7m1!58b1!35m6!1i20!3m2!3b1!26b1!44e1!52b1",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "file": "bam_response_4.txt",
+      "bytes": 222
+    },
+    {
+      "url": "https://www.google.com/maps/preview/lp?authuser=0&hl=tr&gl=tr&pb=!1m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i60107!2m12!1m3!1d3985.745607965194!2d32.705432!3d39.895454!2m3!1f0!2f0!3f0!3m2!1i1440!2i1000!4f13.1!5m2!3b0!5e11",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "file": "bam_response_5.txt",
+      "bytes": 451
+    },
+    {
+      "url": "https://www.google.com/maps/photometa/v1?authuser=0&hl=tr&gl=tr&pb=!1m4!1smaps_sv.tactile!11m2!2m1!1b1!2m2!1str!2str!3m5!1m2!1e10!2sCIHM0ogKEICAgICV5MqehQE!2m1!5s0x14d339e83708ffa3%3A0x228f5626729a027c!4m61!1e1!1e2!1e3!1e4!1e5!1e6!1e8!1e12!1e17!2m1!1e1!4m1!1i48!5m1!1e1!5m1!1e2!6m1!1e1!6m1!1e2!9m36!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e3!2b1!3e2!1m3!1e3!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e1!2b0!3e3!1m3!1e4!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e3!11m2!3m1!4b1",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "file": "bam_response_6.txt",
+      "bytes": 1506
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!6m291!1m8!1m3!1d3985.745608!2d32.705432!3d39.895454!3m2!1i1440!2i1000!4f13.1!3m4!1s0x15670e4576ec53a2!2e21!14i244!18i9!3m4!1s0x15670e4576ec53a2!2e21!14i244!18i9!3m4!1s0x255f9ed83c47de49!2e21!14i991830!18i9991!3m4!1s0x255f9ed83c47de49!2e21!14i991830!18i9991!3m4!1s0xa356f374a406fa10!2e21!14i3911!18i2306!3m4!1s0x98de6f9433366b63!2e21!14i64369!18i2294065!3m4!1s0x6a14762948bcbdf5!2e21!14i64369!18i2294065!3m4!1s0x59bde63d4d05dd74!2e21!14i244!18i9!3m4!1s0x59bde63d4d05dd74!2e21!14i244!18i9!3m4!1s0xe48e95df9ad0633b!2e21!14i243!18i4!3m4!1s0xc0fe87c122020ab!2e21!14i61989!18i9995!3m4!1s0xc0fe87c122020ab!2e21!14i61989!18i9995!3m4!1s0xfbe6567f8b5a085f!2e21!14i241!18i1!3m4!1s0xfece9db12057a616!2e21!14i244!18i9!3m4!1s0xfece9db12057a616!2e21!14i244!18i9!3m4!1s0x69aa8df84ff2ca89!2e21!14i64369!18i2294065!3m4!1s0x489461d183e093b8!2e21!14i64369!18i2294065!3m4!1s0xc5023091729f8486!2e21!14i991830!18i2557708!3m4!1s0xc5023091729f8486!2e21!14i991830!18i2557708!3m4!1s0x1028cbdf5bce7636!2e21!14i991830!18i2557700!3m4!1s0x1028cbdf5bce7636!2e21!14i991830!18i2557700!3m4!1s0xbe9b238745428736!2e21!14i991830!18i2557706!3m4!1s0xbe9b238745428736!2e21!14i991830!18i2557706!3m4!1s0x6b351209819ffae0!2e21!14i991528!18i8706!3m3!1s0x228f5626729a027c!2e26!2e21!3m4!1s0xa5128bf116fd9c8e!2e21!14i249!18i10!3m4!1s0xb579ae43b2b4a0cc!2e21!14i991835!18i9987!3m4!1s0xb579ae43b2b4a0cc!2e21!14i991835!18i9987!3m4!1s0xea1301509139d115!2e21!14i249!18i10!3m4!1s0xd813a81fddb81e12!2e21!14i61986!18i38!3m4!1s0xf1dff66f9e81b705!2e21!14i991529!18i139313!3m4!1s0x421080e383fcad7e!2e21!14i64369!18i2294065!3m4!1s0x54ccf74d867265a1!2e21!14i991831!18i9988!3m4!1s0x54ccf74d867265a1!2e21!14i991831!18i9988!3m4!1s0x6ef0d9ab7572c277!2e21!14i64369!18i2294065!3m4!1s0x9aba4424c419b9c2!2e21!14i991830!18i9991!3m4!1s0xafe118190505f60f!2e21!14i64369!18i2294065!3m4!1s0x95cd8b1b16d9cee6!2e21!14i991835!18i9987!3m4!1s0x95cd8b1b16d9cee6!2e21!14i991835!18i9987!3m4!1s0x5799254bddea52b8!2e21!14i241!18i1!3m4!1s0xdf0fbead45a6d3df!2e21!14i64369!18i2294065!3m4!1s0x2933b71bd3be9263!2e21!14i244!18i9!3m4!1s0x2933b71bd3be9263!2e21!14i244!18i9!3m4!1s0x764ea532a238075d!2e21!14i241!18i1!3m4!1s0xcddb199347743d64!2e21!14i241!18i1!3m4!1s0x1f3485c41407a730!2e21!14i64369!18i2294065!3m4!1s0xe6f59f6efb28605a!2e21!14i244!18i9!3m4!1s0xe6f59f6efb28605a!2e21!14i244!18i9!3m4!1s0x966e90e3edf7367b!2e21!14i244!18i9!3m4!1s0x966e90e3edf7367b!2e21!14i244!18i9!3m4!1s0x7f56e7201485438!2e21!14i61986!18i38!3m4!1s0x48bea750a8b59838!2e21!14i249!18i10!3m4!1s0xf1d501bfe158083f!2e21!14i64369!18i2294065!3m4!1s0x8a92eea0793d06c5!2e21!14i241!18i1!3m4!1s0x6d5c1c9b6db9eb79!2e21!14i241!18i1!4e2!6b0!7m2!1m1!1e11!9m2!1i1!2i150!11m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i6534",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_7.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!8m7!6i0!27m1!1i16392!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A14!8m7!6i21!27m1!1i27742!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A15!8m9!6i333!27m2!1i165568!3i3!29m4!1siw8ta6faM4OHwPAPn5S3qA0%3A5!9siw8ta6faM4OHwPAPn5S3qA0%3A5!15i46458!17siw8ta6faM4OHwPAPn5S3qA0%3A20!8m12!2e22!6i334!20m4!1siw8ta6faM4OHwPAPn5S3qA0%3A5!2s1i%3A0%2Ct%3A158805%2Cp%3Aiw8ta6faM4OHwPAPn5S3qA0%3A5!3siw8ta6faM4OHwPAPn5S3qA0%3A20!4s1i%3A0%2Ct%3A165568%2Ce%3A3%2Cp%3Aiw8ta6faM4OHwPAPn5S3qA0%3A20!29m4!1siw8ta6faM4OHwPAPn5S3qA0%3A5!9siw8ta6faM4OHwPAPn5S3qA0%3A5!15i27626!17siw8ta6faM4OHwPAPn5S3qA0%3A22!8m9!6i334!27m2!1i164967!3i4!29m4!1siw8ta6faM4OHwPAPn5S3qA0%3A5!9siw8ta6faM4OHwPAPn5S3qA0%3A5!15i46458!17siw8ta6faM4OHwPAPn5S3qA0%3A21!8m12!2e22!6i334!20m4!1siw8ta6faM4OHwPAPn5S3qA0%3A5!2s1i%3A0%2Ct%3A158805%2Cp%3Aiw8ta6faM4OHwPAPn5S3qA0%3A5!3siw8ta6faM4OHwPAPn5S3qA0%3A21!4s1i%3A0%2Ct%3A164967%2Ce%3A4%2Cp%3Aiw8ta6faM4OHwPAPn5S3qA0%3A21!29m4!1siw8ta6faM4OHwPAPn5S3qA0%3A5!9siw8ta6faM4OHwPAPn5S3qA0%3A5!15i27626!17siw8ta6faM4OHwPAPn5S3qA0%3A23!8m7!6i334!27m1!1i8415!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A24!8m7!6i394!27m1!1i169877!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A25!8m2!3sdata_rap_link_shown!7i1!9j1798115216650!10i1010!11m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i6409",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_8.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!8m158!6i0!27m31!1i24393!4i1!4i2!4i3!4i4!4i7!4i8!4i9!4i10!4i11!4i12!4i13!4i14!4i15!4i16!4i19!4i20!4i21!4i22!4i23!4i24!4i25!4i26!4i27!4i28!4i29!4i30!4i31!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m5!1i15130!3i0!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQzCcoFXoECAcQIQ!27m2!1i151371!3i1!27m2!1i207560!3i2!27m4!1i145617!3i3!4i5!4i6!27m2!1i145618!3i0!27m2!1i145621!3i1!27m2!1i13537!3i4!27m2!1i13535!3i5!27m2!1i13533!3i6!27m2!1i14796!3i7!27m2!1i13534!3i8!27m3!1i39448!3i9!6e2!27m3!1i39497!3i10!6e2!27m2!1i36622!3i11!27m2!1i38087!3i12!27m4!1i36914!3i13!4i17!4i18!27m2!1i14925!3i0!27m2!1i119438!3i1!27m5!1i3443!3i14!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ61goEHoECAcQFA!27m5!1i38093!3i15!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ61goEHoECAcQFA!27m5!1i18491!3i16!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ_doBKA56BAgHEBE!27m2!1i38097!3i17!27m5!1i38096!3i18!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ_doBKA56BAgHEBE!27m2!1i27644!3i19!27m2!1i55025!3i20!27m2!1i27021!3i21!27m2!1i7074!3i22!27m5!1i5615!3i23!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQkI4GKAB6BAgHEB8!27m2!1i6296!3i24!27m2!1i7701!3i25!27m3!1i295513!3i26!4i32!27m2!1i295514!3i0!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A7!8m7!6i2126!27m1!1i10448!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A9!8m10!6i2649!27m1!4i1!27m2!1i42999!3i0!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A10!9j1798115213978!10i2672!11m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i6409",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_9.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!8m2!33m1!3i47045358!11m2!1siw8ta6faM4OHwPAPn5S3qA0!7e81",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_10.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!8m68!6i0!27m2!1i134206!4i1!27m11!1i147310!3i0!4i2!4i3!4i4!4i5!4i6!4i7!4i8!4i9!4i10!27m2!1i147312!3i0!27m5!1i41987!3i1!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m5!1i120706!3i2!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m5!1i150577!3i3!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m5!1i120699!3i4!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m5!1i120701!3i5!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m5!1i120716!3i6!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m5!1i120705!3i7!232m2!1m1!5s2ahUKEwjGlOyTheyYAxWzKBAIHSm3LoYQ8BcoAHoECAcQAg!27m2!1i147311!3i8!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A30!8m6!6i1440!29m4!1siw8ta6faM4OHwPAPn5S3qA0%3A7!2zMWk6MSx0OjE1MTMwLGU6MCxwOml3OHRhNmZhTTRPSHdQQVBuNVMzcUEwOjc!12e3!17siw8ta6faM4OHwPAPn5S3qA0%3A31!8m7!6i1510!27m1!1i49419!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A33!8m7!6i1745!27m1!1i10452!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A36!8m7!6i1745!27m1!1i11886!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A37!8m7!6i1745!27m1!1i11887!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A38!8m7!6i1745!27m1!1i64450!29m3!1siw8ta6faM4OHwPAPn5S3qA0!15i9747!17siw8ta6faM4OHwPAPn5S3qA0%3A39!8m2!3sveeh-interaction!7i1!9j1798115217660!10i1958!11m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i6409",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_11.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!8m2!33m1!3i47045357!11m2!1siw8ta6faM4OHwPAPn5S3qA0!7e81",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_12.txt",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.google.com/maps/preview/log204?authuser=0&hl=tr&gl=tr&pb=!6m25!1m10!1m3!1d3!2d32.705432!3d39.895454!2m1!2f90!3m2!1i1440!2i1000!4f75!2m9!1e2!5m7!1sCIHM0ogKEICAgICV5MqehQE!3e12!4sBam%20Board%20Game%20Cafe!22m3!2m2!1e10!2sCIHM0ogKEICAgICV5MqehQE!4e2!7m2!1m1!1e11!11m3!1siw8ta6faM4OHwPAPn5S3qA0!7e81!15i6535",
+      "status": 204,
+      "content_type": "image/gif",
+      "file": "bam_response_13.txt",
+      "bytes": 0
+    }
+  ],
+  "refs": {
+    "google_images": [
+      "https://lh3.googleusercontent.com/gpms-cs-s/AOkcUvPjuq41VnexuqlK_YRwoYw4vuxIVRR_Vuz3Q-SCScelpp68zEEnuhyVLGWkV0Mm5b-wFPI5m85wtIuPYJZ3VNwjP6Y1MAun6pBUZxzFF-SlQD2EGX3-pibxwxDbKafVOWILm0lmOA=k-no"
+    ],
+    "photo_ids": [
+      "CIHM0ogKEICAgICV5MqehQE"
+    ]
+  }
+}

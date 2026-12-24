@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-24T12:17:26.798437+00:00",
+  "snapshot_sha256": "8caf6271a7f22d295b9b46a45e40009ac31eeaf902325ce568d3b9efdfa44929",
+  "sources": [
+    {
+      "id": "user-center",
+      "url": "https://maps.app.goo.gl/dqBj2RHGrtqkr86T7",
+      "resolved_url": "https://www.google.com/maps/search/39.895371,+32.705662",
+      "use": "Yalnız kullanıcının belirlediği merkez koordinatı"
+    },
+    {
+      "id": "osm-current-map",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=32.7040,39.8941,32.7073,39.8967",
+      "local_file": "kaynaklar/osm_map.osm",
+      "license": "ODbL-1.0",
+      "retrieved_on": "2026-12-24",
+      "sha256": "8caf6271a7f22d295b9b46a45e40009ac31eeaf902325ce568d3b9efdfa44929",
+      "use": "Yol eksenleri, bina izleri, kafe işletme noktaları"
+    },
+    {
+      "id": "osm-license",
+      "url": "https://www.openstreetmap.org/copyright",
+      "use": "Atıf ve lisans"
+    },
+    {
+      "id": "bam-official",
+      "url": "https://www.bamboardgame.com/",
+      "use": "İşletme kimliği ve No:9 adresi; geometri veya kaplama kaynağı değil"
+    },
+    {
+      "id": "google-maps-urls",
+      "url": "https://developers.google.com/maps/documentation/urls/get-started",
+      "use": "Harici keşif ve panorama arama bağlantıları; kapsam doğrulaması değil"
+    },
+    {
+      "id": "google-photos-api",
+      "url": "https://developers.google.com/maps/documentation/places/web-service/place-photos",
+      "use": "Resmî API/attribution koşulları; API oturumu sağlanmadı, fotoğraf alınmadı"
+    }
+  ],
+  "google_media": {
+    "downloaded": true,
+    "mapped_street_or_building_geometry_traced": false,
+    "used_as_model_appearance_reference": true,
+    "source_photo_pixels_embedded_in_model_textures": false,
+    "official_places_api_available": false,
+    "photos_in_viewer": "four_attributed_local_reference_photos"
+  },
+  "individual_google_photo_sources": [
+    {
+      "id": "gm-photo-deluna-01",
+      "provider": "Google Maps",
+      "photo_url": "https://www.google.com/maps/@39.895581,32.705655,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhC6AdIJf286AirIFKYSn4Fq!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhJmfG7JCZOQSYS8uAjNE4iOMmiorB825w-61UbRf41D1zh3BrTPJ0214BLOXrS_DeSP6EBVtkRzuGd4xqQsTWc51ziaZS9Wn4Htll0ZUMGFZYGDA1HSWAgptN6KYsrOmJKumOlOEzkdLud%3Dw86-h114-k-no!7i3000!8i4000?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "place_url": "https://www.google.com/maps/search/?api=1&query=DeLuna%20Cafe%20Mutlukent%20Mah.%2C%20Mutluk%C3%B6y%20Sitesi%2C%201950.%20Sokak%20No%3A12%2C%20%C3%87ankaya%20Ankara",
+      "local_reference": "kaynaklar/google_maps/deluna_referans.jpg",
+      "sha256": "52b7ac172a2763538cc982d23fbe4ccc80a018be5c4bee5bfdaec20226d3e342",
+      "uploader": "Gaye Yanar",
+      "uploader_type": "customer",
+      "photo_label_date": "2026-11",
+      "capture_date_label": "2026-11",
+      "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+      "inspection_status": "visually_inspected",
+      "source_coverage": "one_public_cover_photo_not_entire_gallery"
+    },
+    {
+      "id": "gm-photo-cups-01",
+      "provider": "Google Maps",
+      "photo_url": "https://www.google.com/maps/@39.895753,32.705472,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICe3I_NiwE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Wj_lQk1ZzUREFDuKHY8-LTHqadWoseokYmw1q_PKzkwH_hPJYN0uQNHqjtGH3Iulm7Ok-3v1fp9oARLISBB0qGRiCPuZzan5n0lPe_C0qf4sbhIgSFx4w2pJYNwfvBt0nxl2rfu%3Dw86-h114-k-no!7i1512!8i2016?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "place_url": "https://www.google.com/maps/place/The+Cups+Coffee+House+%C3%9Cmitk%C3%B6y/@39.895753,32.705472,17z/data=!3m1!4b1!4m6!3m5!1s0x14d339e8f7de9667:0x3001628b11f40c9c!8m2!3d39.895753!4d32.705472!16s%2Fg%2F11tcxmbw26",
+      "local_reference": "kaynaklar/google_maps/cups_referans.jpg",
+      "sha256": "028a08a6b87326de39e0e2374105db2c9946ad2e890e8342ce363f2f07b34ad7",
+      "uploader": "The Cups Coffee House Ümitköy",
+      "uploader_type": "business",
+      "photo_label_date": "2022-09",
+      "capture_date_label": "2022-08",
+      "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+      "inspection_status": "visually_inspected",
+      "source_coverage": "one_public_cover_photo_not_entire_gallery"
+    },
+    {
+      "id": "gm-photo-bikavanoz-01",
+      "provider": "Google Maps",
+      "photo_url": "https://www.google.com/maps/@39.895642,32.705598,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIC_2paMtgE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WioYrrxf1x-ykdWweH3V4l28P6Qe-8bQcGxQoKiQ-ZeZstlTDOFILHG9nOdYyYVnMawsoBxL8YuWKF1nO_kx_-nhQ0SE1lWoJ4-BQi_Gi61EI43LgEpwsFiOJL0BuweTe0KopoO0A%3Dw129-h86-k-no!7i7008!8i4672?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "place_url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bi%E2%80%99Kavanoz%20Mutlukent%20Mah.%2C%20Mutluk%C3%B6y%20Sitesi%2C%201950.%20Sokak%20No%3A8%2C%20%C3%87ankaya%20Ankara",
+      "local_reference": "kaynaklar/google_maps/bikavanoz_referans.jpg",
+      "sha256": "f47b606a2628d7f042c866a7d0910477ecfc2cc25bf57b009f2b83e84290c06e",
+      "uploader": "Özge Köktürk",
+      "uploader_type": "customer",
+      "photo_label_date": "2025-01",
+      "capture_date_label": "2025-01",
+      "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+      "inspection_status": "visually_inspected",
+      "source_coverage": "one_public_cover_photo_not_entire_gallery"
+    },
+    {
+      "id": "gm-photo-bam-01",
+      "provider": "Google Maps",
+      "photo_url": "https://www.google.com/maps/@39.895454,32.705432,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICV5MqehQE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WhT-bq_dtvKaofB3-iqfwzU80tzsAOwizRbYlpP4h30JHnXnVmduyqPsNxjvXmu06Y2fSeEDP4jxWiQiQWoZ8UkX430ZTfyKivu5TD6cOI61z4WKrwS0_2EDLGXbALMQ27ipMPjVg%3Dw86-h86-k-no!7i1080!8i1080?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "place_url": "https://www.google.com/maps/search/?api=1&query=Bam%20Board%20Game%20Cafe%20Mutlukent%20Mah.%2C%201950.%20Sokak%20No%3A9%2C%20%C3%87ankaya%20Ankara",
+      "local_reference": "kaynaklar/google_maps/bam_referans.jpg",
+      "sha256": "1322a58e8e9c82e7630405237c7e173dda7396e1966a63547bd9c25c3d5b9dee",
+      "uploader": "Bam Board Game Cafe",
+      "uploader_type": "business",
+      "photo_label_date": "2023-12",
+      "capture_date_label": "2023-12",
+      "rights_status": "not_open_licensed_no_reuse_permission_asserted",
+      "inspection_status": "visually_inspected",
+      "source_coverage": "one_public_cover_photo_not_entire_gallery"
+    }
+  ],
+  "notes": [
+    "Eski Overpass kopyaları güncel geometriye karıştırılmadı.",
+    "Snapshot nesne zaman damgaları ölçüm tarihi değildir.",
+    "Kaynaklı açık harita verisi, saha doğrulaması anlamına gelmez."
+  ]
+}

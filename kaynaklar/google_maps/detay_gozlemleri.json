@@ -1,0 +1,128 @@
+{
+  "bam-profile-01": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "Mevcut BAM kapak fotoğrafı (gm-photo-bam-01) ile aynı görüntü içeriği; katkı profilinde tekrar kayıt.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "bam-profile-02": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "Mevcut BAM kapak fotoğrafı (gm-photo-bam-01) ile aynı görüntü içeriği; katkı profilinde tekrar kayıt.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "bam-profile-03": {
+    "visually_reviewed": true,
+    "categories": ["tezgah", "dekor", "aydinlatma"],
+    "observation": "Açık gri servis yüzeyi üzerinde figürler ve beyaz/siyah kask; arkada koyu menü panelleri, kahve makinesi, blender ve pompa şişeleri; sağda siyah davlumbaz; tavanda gömme yuvarlak ışık görülüyor.",
+    "limits": ["Tezgâhın tam çevresi ve metre ölçüsü bilinmiyor.", "Yakın plan, toplam oda yerleşimini veya müşteri kapısını göstermiyor."]
+  },
+  "bam-profile-04": {
+    "visually_reviewed": true,
+    "categories": ["tezgah", "dekor", "aydinlatma"],
+    "observation": "03 numaralı tezgâh yakın planıyla aynı görüntü içeriği; ayrı Google fotoğraf kimliği olsa da yeni benzersiz görüntü sayılmadı.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "bam-profile-05": {
+    "visually_reviewed": true,
+    "categories": ["tezgah", "dekor", "aydinlatma"],
+    "observation": "Önde içeceklerin görüldüğü cam servis vitrini ve soğuk beyaz ışık şeridi; üstünde ahşap BAM harfleri, kavanozlar ve küçük oyun parçaları; arkada çok panelli siyah menü duvarı, açık raf ve sağda davlumbaz; tavanda üç yuvarlak spot görülüyor.",
+    "limits": ["Yazıların tamamı veya fiyatlar geometriye/dokuya kopyalanmadı.", "Tezgâh ve masa arasındaki gerçek mesafe ile bütün salon planı bilinmiyor."]
+  },
+  "cups-profile-01": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "Hasır/örgü sarkıt lambalar, duvarda yedi adet soyut tablo, köşede saksıda yapraklı bitki, yuvarlak ahşap sehpa, örgülü ahşap kollu koltuklar ve arka bölümde minderli sedir oturma alanı görülüyor.",
+    "limits": ["İç mekânın tek köşesini gösterir; tezgâh ve müşteri ana kapısı bu karede görünmüyor.", "Ölçek ve duvar uzunlukları fotoğraftan çıkarılmadı."]
+  },
+  "cups-profile-02": {
+    "visually_reviewed": true,
+    "categories": ["tezgah", "dekor", "aydinlatma"],
+    "observation": "Ön yüzünde siyah kabartma The Cups Coffee House yazısı bulunan açık renk servis tezgâhı, üzerinde siyah kahve değirmeni ve beyaz espresso makinesi, tavanda üç kubbe/küre sarkıt lamba ve arkada koyu doğramalı pencere ile hasır sarkıtlar görülüyor.",
+    "limits": ["Tezgâhın tam uzunluğu ve arkasındaki hazırlık alanı yerleşimi görünmüyor.", "Mekânın toplam planı ve müşteri girişi bu karede yer almıyor."]
+  },
+  "cups-profile-03": {
+    "visually_reviewed": true,
+    "categories": ["giris", "dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "Siyah metal çerçeveli cam bölme ve açık cam kanatlı iç kapı, arkasında kemerli niş raflar, uzun ahşap masa ve hazeran sırtlı sandalyeler, hasır sarkıt, tavanda ray spotlar ve saksı bitkisi görülüyor.",
+    "limits": ["Görünen kapı iç bölme kapısıdır; sokaktan gelen müşteri ana girişi değildir.", "Oda boyutları ve masa ölçüleri fotoğraftan belirlenemedi."]
+  },
+  "cups-profile-04": {
+    "visually_reviewed": true,
+    "categories": ["giris", "cephe", "dekor", "teras", "aydinlatma"],
+    "observation": "Mevcut dış cephe kapak fotoğrafı (gm-photo-cups-01) ile aynı görüntü içeriği; katkı profilinde tekrar kayıt olarak yer alıyor.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "cups-profile-05": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "cups-profile-01 iç mekân oturma köşesi fotoğrafıyla aynı görüntü içeriği; farklı bağlantı/kimlikle tekrar kayıt.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "cups-profile-06": {
+    "visually_reviewed": true,
+    "categories": ["tezgah", "dekor", "aydinlatma"],
+    "observation": "cups-profile-02 servis tezgâhı ve espresso makinesi fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "cups-profile-07": {
+    "visually_reviewed": true,
+    "categories": ["giris", "dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "cups-profile-03 cam bölmeli iç oda fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "cups-profile-08": {
+    "visually_reviewed": true,
+    "categories": ["tezgah", "dekor", "aydinlatma"],
+    "observation": "cups-profile-02 servis tezgâhı ve espresso makinesi fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "cups-profile-09": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "cups-profile-01 iç mekân oturma köşesi fotoğrafıyla aynı görüntü içeriği; tekrar kayıt.",
+    "limits": ["Aynı JPEG SHA-256 özetiyle tekrar olarak ayıklandı."]
+  },
+  "deluna-profile-01": {
+    "visually_reviewed": true,
+    "categories": ["mobilya"],
+    "observation": "Ahşap masa yüzeyi üzerinde siyah servis tepsileri, üç fincan kahve, tatlı kâsesi ve Deluna logolu servis kâğıdı görülüyor.",
+    "limits": ["Yakın çekim masa üstü sunum fotoğrafıdır; mekân geometrisi, duvarlar ve oturma düzeni görünmüyor."]
+  },
+  "deluna-profile-02": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "oturma", "mobilya", "aydinlatma"],
+    "observation": "Ahşap parke zemin üzerinde iki bambu/hasır örgülü koltuk, desenli kırlentler, koyu gövdeli yuvarlak sehpa, duvarda üç yuvarlak hasır çerçeveli ayna, sağda yarım ay kabartmalı ışıklı duvar panosu ve iki büyük dokulu ahşap vazo görülüyor.",
+    "limits": ["İç salonun tek duvarını gösterir; ana giriş ve teras bu karede görünmüyor.", "Mobilya ve duvar ölçüleri belirsizdir."]
+  },
+  "deluna-profile-03": {
+    "visually_reviewed": true,
+    "categories": ["tezgah", "dekor", "aydinlatma"],
+    "observation": "Desenli karo zemin önünde yuvarlak açık renk servis tezgâhı ucu ve menü kartı, yanında üç bölmeli ahşap servis/peçete dolabı, duvarda beş yuvarlak hasır ayna ve iki sıra dokulu hasır duvar sepeti, tavanda gömme spotlar ve sağda koyu mermer görünümlü tuvalet kapısı görülüyor.",
+    "limits": ["Tezgâhın yalnız sağ ön kenarı görünüyor; tam tezgâh uzunluğu ve arkası görünmüyor.", "Kat planı ve geçiş genişlikleri ölçülmemiştir."]
+  },
+  "deluna-profile-04": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "teras", "oturma", "mobilya", "aydinlatma"],
+    "observation": "Ön planda ahşap parke üzerinde bambu koltuklar ve yuvarlak sehpa, duvarda ay ve kuş temalı tablo ile hasır aynalar; ahşap çerçeveli geniş geçiş açıklığının ötesinde desenli karo zeminli, cam çatılı/cepheli bahçe odası, hasır sarkıtlar ve açık renk masa/sandalyeler görülüyor.",
+    "limits": ["İç salon ile camlı bahçe bölümü arasındaki geçişi gösterir; sokak cephesi ve dış kapı belirsizdir.", "Ölçek ve kesin oda boyutları bilinmiyor."]
+  },
+  "deluna-profile-05": {
+    "visually_reviewed": true,
+    "categories": ["dekor", "teras", "oturma", "mobilya", "aydinlatma"],
+    "observation": "Ön planda koyu mermer görünümlü şömine sekisi, ahşap köşe rafında dekoratif figürler, duvarda metal Atatürk silüeti panosu ve şömine maşa takımı; sağda desenli karo zeminli camlı bahçe odasında ağaç gövdesi çevresindeki sarı ışıklı yuvarlak ahşap eleman, örgü sarkıt ve ahşap kolluklu koltuklar görülüyor.",
+    "limits": ["İç duvar detayı ile arka plandaki bahçe odasını gösterir; sokak girişi görünmüyor.", "Gerçek mesafeler ve yükseklikler ölçülmemiştir."]
+  },
+  "deluna-profile-06": {
+    "visually_reviewed": true,
+    "categories": ["mobilya"],
+    "observation": "Ahşap masa üzerinde siyah tepsi, Deluna yazılı servis kâğıdı ve tiramisu sunumu yakın plan görülüyor.",
+    "limits": ["Yakın çekim ürün fotoğrafıdır; mekânsal yerleşim, duvarlar ve mobilya düzeni hakkında bilgi vermez."]
+  },
+  "deluna-profile-07": {
+    "visually_reviewed": true,
+    "categories": ["dekor"],
+    "observation": "Sıcak ve soğuk içecekler ile mocktaillerin yer aldığı basılı Deluna Cafe menü sayfası; alt bölümde Self Servis ibaresi ve 06.07.2026 tarihli fiyat düzenlemesi notu görülüyor.",
+    "limits": ["Basılı menü sayfası fotoğrafıdır; fiziksel mekân geometrisi veya kategori yerleşimi göstermez."]
+  }
+}

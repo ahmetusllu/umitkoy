@@ -1,0 +1,448 @@
+{
+  "stage": "google_maps_photo_appearance_models_uncalibrated",
+  "center_wgs84": [
+    32.705662,
+    39.895371
+  ],
+  "radius_m": 50,
+  "photo_count": 4,
+  "photo_uploaders": {
+    "customer": 2,
+    "business": 2
+  },
+  "modelled_category_sections": 18,
+  "not_visible_sections": 14,
+  "assets": [
+    {
+      "file": "modeller/deluna_gorsel.glb",
+      "bytes": 1294212,
+      "meshes": 263,
+      "source_id": "gm-photo-deluna-01",
+      "source_uploader": "Gaye Yanar",
+      "sha256": "226082511d3f571767ca49e155c3c3980990351f0f20e92f8eb1de1993d78b1d",
+      "metric_calibrated": false
+    },
+    {
+      "file": "modeller/cups_gorsel.glb",
+      "bytes": 422896,
+      "meshes": 143,
+      "source_id": "gm-photo-cups-01",
+      "source_uploader": "The Cups Coffee House Ümitköy",
+      "sha256": "4a908d1ddbff62787e7740659982c2de3e51832571473fb2ed34e643300069d3",
+      "metric_calibrated": false
+    },
+    {
+      "file": "modeller/bikavanoz_gorsel.glb",
+      "bytes": 783920,
+      "meshes": 170,
+      "source_id": "gm-photo-bikavanoz-01",
+      "source_uploader": "Özge Köktürk",
+      "sha256": "a1871316a51a92d8868cae2ca1f0fd6732b9c230ae3fd8016cc2f9ab6a703d0c",
+      "metric_calibrated": false
+    },
+    {
+      "file": "modeller/bam_gorsel.glb",
+      "bytes": 195576,
+      "meshes": 20,
+      "source_id": "gm-photo-bam-01",
+      "source_uploader": "Bam Board Game Cafe",
+      "sha256": "0bef20798a20752b713c6583d98c93a98ee78b49812753e3fd4b107d3684f74e",
+      "metric_calibrated": false
+    }
+  ],
+  "technical_checks": {
+    "geometri": 24,
+    "tarayici": 18,
+    "fotograf_modelleri": 99
+  },
+  "all_technical_checks_passed": true,
+  "metric_calibrated": false,
+  "real_street_to_interior_route_verified": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 26,
+      "sha256": "472f568478bff9056ec56b5c5e8a7ca3d280c651d527321e1eb80892801164be"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2083,
+      "sha256": "3ea65897c2202463d30953a6e64883f31eccf97a68dc9d8f793374d58e987e75"
+    },
+    {
+      "path": "bolge.geojson",
+      "bytes": 128373,
+      "sha256": "d1f94da0c55cdd30152384a4317cda8b89270142596514ba701d59779983850a"
+    },
+    {
+      "path": "bolge_plani.svg",
+      "bytes": 37731,
+      "sha256": "fdeff593d34c42ba024766a866853e07ae262c303cda31fa54a7c4842d0b6125"
+    },
+    {
+      "path": "dogrulama/fotograf_modelleri.json",
+      "bytes": 15608,
+      "sha256": "7a1dc5a10036ac617a49259dc8f6a735699b14c29e0578f39125a3a279746231"
+    },
+    {
+      "path": "dogrulama/geometri.json",
+      "bytes": 3341,
+      "sha256": "6aecd3e4a63e8a5998aa764ddfd0a02258cf99cb3c78d5f9a974d69188ac9fb5"
+    },
+    {
+      "path": "dogrulama/mobil.png",
+      "bytes": 152484,
+      "sha256": "54ba351eb298063e33d09d19eb78d396712031600803e418a3c21375b66cb2ba"
+    },
+    {
+      "path": "dogrulama/model_bam.png",
+      "bytes": 233902,
+      "sha256": "845a320fe72dba2181f0d1eeb4da24f4c476fc4b9a8e9b6b50c126b5e597e217"
+    },
+    {
+      "path": "dogrulama/model_bikavanoz.png",
+      "bytes": 271565,
+      "sha256": "ca57ba29a675f8f4140ed21e42c9169988f58c6146ffdf3e13a03d0dec1b9192"
+    },
+    {
+      "path": "dogrulama/model_cups.png",
+      "bytes": 207983,
+      "sha256": "8c1de29f0e2d6a7f476c66bd5754a39765b0124a25eccb6158f5e493f5b895c3"
+    },
+    {
+      "path": "dogrulama/model_deluna.png",
+      "bytes": 323785,
+      "sha256": "af69f0c51cabdba7696dd5ae61e397162ebee8233e071c59560a8d16a412dffe"
+    },
+    {
+      "path": "dogrulama/model_mobil.png",
+      "bytes": 204323,
+      "sha256": "596bd3f05300c934d874f7c23bea27e5e7f514e4f2f1b17517ecdca71c39277d"
+    },
+    {
+      "path": "dogrulama/onizleme.png",
+      "bytes": 169020,
+      "sha256": "e99281a172b1d257ad691e87a5c3feca041d56085f19ec64f6b2b85b5de6a0d0"
+    },
+    {
+      "path": "dogrulama/plan.png",
+      "bytes": 250057,
+      "sha256": "840208902620b04d053c8b7938dda2c2a95a29db6a7d931544746e77a8c032f2"
+    },
+    {
+      "path": "dogrulama/tarayici.json",
+      "bytes": 2682,
+      "sha256": "5bf7a939c0e756bc27ade477cc06f118239008b5f8e92adf6fed3115f8163acc"
+    },
+    {
+      "path": "dogrulama/yuruyus.png",
+      "bytes": 126843,
+      "sha256": "0d43d534ba0ebbaf44398601197b182d834b0e8bd755bac65d81925cd8c53050"
+    },
+    {
+      "path": "inceleme.md",
+      "bytes": 15750,
+      "sha256": "65040e2c88a649aafc5741f737ca8d61ed1408600933888cf6813125932ad61c"
+    },
+    {
+      "path": "kafe_envanteri.csv",
+      "bytes": 15012,
+      "sha256": "1bdb1a1bf474e9a20c0dbbedf4a6666898c2ff9ae699055a574374b960995fb1"
+    },
+    {
+      "path": "kaynaklar/google_maps/bam_galeri.png",
+      "bytes": 834094,
+      "sha256": "ae1f124818fef6344c62b810809d47baf49576dd912b76cbca858da3381af998"
+    },
+    {
+      "path": "kaynaklar/google_maps/bam_galeri.txt",
+      "bytes": 13,
+      "sha256": "c2d62c03259ee8cccbbfb19c70d9962faf233b01b513260e4adc086fc85716ed"
+    },
+    {
+      "path": "kaynaklar/google_maps/bam_referans.jpg",
+      "bytes": 433546,
+      "sha256": "1322a58e8e9c82e7630405237c7e173dda7396e1966a63547bd9c25c3d5b9dee"
+    },
+    {
+      "path": "kaynaklar/google_maps/bam_sayfa.txt",
+      "bytes": 926,
+      "sha256": "03b21902904918c5f12f85def68355ed1703ab004554bd487fed96ec930d3d1c"
+    },
+    {
+      "path": "kaynaklar/google_maps/bikavanoz_galeri.png",
+      "bytes": 1098729,
+      "sha256": "c3072df16bd3b3f6fd71ec625bdcf8b3de6b8eaa5786950909abe4a890775184"
+    },
+    {
+      "path": "kaynaklar/google_maps/bikavanoz_galeri.txt",
+      "bytes": 207,
+      "sha256": "bf23a63aa30fab474d701dc9c022a9293b72d58453eebab14f508b3dc1462854"
+    },
+    {
+      "path": "kaynaklar/google_maps/bikavanoz_referans.jpg",
+      "bytes": 365064,
+      "sha256": "f47b606a2628d7f042c866a7d0910477ecfc2cc25bf57b009f2b83e84290c06e"
+    },
+    {
+      "path": "kaynaklar/google_maps/bikavanoz_sayfa.txt",
+      "bytes": 694,
+      "sha256": "f92440854cdaa1765d9cb18b3306ae9b9df0d2395803d3702bf5a30a5c64b60c"
+    },
+    {
+      "path": "kaynaklar/google_maps/cups_galeri.png",
+      "bytes": 1041685,
+      "sha256": "1e2fba4e55e584b9f2024e9bf1f52f811b25b9c0240b6016872efc07bc00f4f3"
+    },
+    {
+      "path": "kaynaklar/google_maps/cups_galeri.txt",
+      "bytes": 266,
+      "sha256": "832fd822bf68ee9bee0926f4dc6741c3e1aca2a56c9b95609955cc72738184a1"
+    },
+    {
+      "path": "kaynaklar/google_maps/cups_referans.jpg",
+      "bytes": 257991,
+      "sha256": "028a08a6b87326de39e0e2374105db2c9946ad2e890e8342ce363f2f07b34ad7"
+    },
+    {
+      "path": "kaynaklar/google_maps/cups_sayfa.txt",
+      "bytes": 682,
+      "sha256": "fea99add6ee2ecd93980a7fdf284f9d530e9a999e3f070e6522d8dc8402c06ad"
+    },
+    {
+      "path": "kaynaklar/google_maps/deluna_galeri.png",
+      "bytes": 1286352,
+      "sha256": "55cc6161eaf00ce1058035e634b2729e26fa9b75817e7a70827aeab4574aa521"
+    },
+    {
+      "path": "kaynaklar/google_maps/deluna_galeri.txt",
+      "bytes": 203,
+      "sha256": "a01753ab245c869aa8d2aff6b7a4eaecc85e054c036b18ef300e810d4769fbbe"
+    },
+    {
+      "path": "kaynaklar/google_maps/deluna_referans.jpg",
+      "bytes": 343191,
+      "sha256": "52b7ac172a2763538cc982d23fbe4ccc80a018be5c4bee5bfdaec20226d3e342"
+    },
+    {
+      "path": "kaynaklar/google_maps/deluna_sayfa.txt",
+      "bytes": 718,
+      "sha256": "28fd16f22bbc5e52617a8d069cb21a673b5d8c6e2b2ffc09d8c9db348f6cf43a"
+    },
+    {
+      "path": "kaynaklar/google_maps/ek_fotograf_arastirmasi.md",
+      "bytes": 5631,
+      "sha256": "6267b474c4d7f2927f9b1b832d3673c546882c2f2fb8a7a073ce143595226c45"
+    },
+    {
+      "path": "kaynaklar/google_maps/erisim_kaydi.json",
+      "bytes": 3351,
+      "sha256": "4ec84fc0a2d07c089334e78a9f0094ad9f6885bb64e4cd2a340ad72476a5dfc4"
+    },
+    {
+      "path": "kaynaklar/google_maps/erisim_siniri.png",
+      "bytes": 654819,
+      "sha256": "9071b7a9a70d0cdc54479fa39a17ffe5e7f0d4515aeb9d0df05d3e8266a87acb"
+    },
+    {
+      "path": "kaynaklar/google_maps/erisim_siniri.txt",
+      "bytes": 1318,
+      "sha256": "b8dcda2964cce6523e988e45a6d98d7100095688c12ac99e2de829a7dceaddb7"
+    },
+    {
+      "path": "kaynaklar/google_maps/gorsel_dosyalari.json",
+      "bytes": 3078,
+      "sha256": "65f5bb6fb26077f2a4f04264454a87929216b92a06aab87d9b9505711c0fe7e4"
+    },
+    {
+      "path": "kaynaklar/google_maps/gozlemler.json",
+      "bytes": 18661,
+      "sha256": "d3f8907f4f03abe32055656a933f98208813d3d8bc89c170f6d87b38db8d31f2"
+    },
+    {
+      "path": "kaynaklar/kafe_adaylari.json",
+      "bytes": 23810,
+      "sha256": "4505275f945940f8252b8fba067b070308a46502f6d0be6b2635cb5fb7ccd7b9"
+    },
+    {
+      "path": "kaynaklar/kafe_arastirmasi.md",
+      "bytes": 9785,
+      "sha256": "6d9de846bf0644f2c6f967a012529d5e1846530535fad3b4acf348153a193652"
+    },
+    {
+      "path": "kaynaklar/kaynak_kaydi.json",
+      "bytes": 6930,
+      "sha256": "e4d65eb672030ec555628f950c7726d4f20a6612198fd84876eaaca26ff2490c"
+    },
+    {
+      "path": "kaynaklar/osm_map.osm",
+      "bytes": 115194,
+      "sha256": "8caf6271a7f22d295b9b46a45e40009ac31eeaf902325ce568d3b9efdfa44929"
+    },
+    {
+      "path": "kaynaklar/reverse.json",
+      "bytes": 816,
+      "sha256": "bac066e7ff59b29b2e3daf24f184f6ec2cecaf626508512b83f99d0b36fb8d86"
+    },
+    {
+      "path": "krokiler/BAM_dekor_objeler.csv",
+      "bytes": 1998,
+      "sha256": "2b18af19b32c90c9da6cbd7f4d511113c38662627062813a6b246678914da4d5"
+    },
+    {
+      "path": "krokiler/BAM_notlar.md",
+      "bytes": 3119,
+      "sha256": "88a2facd6f5862c7e69a0cf96bf8c7747ff2c2916eab556ae0b5e8d2eb1c8e66"
+    },
+    {
+      "path": "krokiler/BAM_olceksiz_taslak.svg",
+      "bytes": 2675,
+      "sha256": "e47156a677d04be299fc48c615cee324abcb34705b5059dffff425b24d4d6e24"
+    },
+    {
+      "path": "krokiler/fotograf_obje_envanteri.csv",
+      "bytes": 5638,
+      "sha256": "bae336997f1ffaf7a13dc1377f4bb7f76eba995a79ba8619ace8f79a7c7189bc"
+    },
+    {
+      "path": "krokiler/fotograf_tabanli_modeller.json",
+      "bytes": 18661,
+      "sha256": "d3f8907f4f03abe32055656a933f98208813d3d8bc89c170f6d87b38db8d31f2"
+    },
+    {
+      "path": "modeller/README.md",
+      "bytes": 3373,
+      "sha256": "8eac6b17896e9d02c0c82303877bf6da9ed63bd22cf434836dce2d09c7aae2c1"
+    },
+    {
+      "path": "modeller/bam_gorsel.glb",
+      "bytes": 195576,
+      "sha256": "0bef20798a20752b713c6583d98c93a98ee78b49812753e3fd4b107d3684f74e"
+    },
+    {
+      "path": "modeller/bikavanoz_gorsel.glb",
+      "bytes": 783920,
+      "sha256": "a1871316a51a92d8868cae2ca1f0fd6732b9c230ae3fd8016cc2f9ab6a703d0c"
+    },
+    {
+      "path": "modeller/cups_gorsel.glb",
+      "bytes": 422896,
+      "sha256": "4a908d1ddbff62787e7740659982c2de3e51832571473fb2ed34e643300069d3"
+    },
+    {
+      "path": "modeller/deluna_gorsel.glb",
+      "bytes": 1294212,
+      "sha256": "226082511d3f571767ca49e155c3c3980990351f0f20e92f8eb1de1993d78b1d"
+    },
+    {
+      "path": "pilot_sahne.json",
+      "bytes": 154257,
+      "sha256": "9108bbefb0019cdcf1b30fb8c025c15d4c65152875c3a689254a82c4b80dd17a"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 48,
+      "sha256": "a796587d5e5d2f61a0f3eddc280a423d514230ead0d8d67e6d62e23976c8ed34"
+    },
+    {
+      "path": "saha_gorevleri.csv",
+      "bytes": 2152,
+      "sha256": "967f3f97f01db7b2857ec465d68936b2c475163181bf982d8ad9c0b7b0271bb9"
+    },
+    {
+      "path": "scripts/dogrula.py",
+      "bytes": 5654,
+      "sha256": "737a84a404b8fa0d4d1d05fe778bfffbc220724c6257c000902396ac9055afd2"
+    },
+    {
+      "path": "scripts/fotograf_dogrula.py",
+      "bytes": 7356,
+      "sha256": "82a3b8215df424b2ec4660df5a2ab3b6a6290f8a343ba98694da74cacfb5230b"
+    },
+    {
+      "path": "scripts/fotograf_verisi.py",
+      "bytes": 11390,
+      "sha256": "d405fb32b8f356faf80bf7ec0b192611467549a11a71f1e03e8902548d3f7670"
+    },
+    {
+      "path": "scripts/tarayici_dogrula.py",
+      "bytes": 6220,
+      "sha256": "1fd680c84ca0cd5e57e03152083924ad5aaa35a8939784fbb7d023fc16367523"
+    },
+    {
+      "path": "scripts/uret.py",
+      "bytes": 33280,
+      "sha256": "efd19546912c37b3d173c6870f4f05909f9d88cbd34b58214d70a4ed5d1ff783"
+    },
+    {
+      "path": "sokak_objeleri.csv",
+      "bytes": 122,
+      "sha256": "0b971b5f3082e0c2b32060f51e26a8f0fc9700e573c2bff53e345b4e495c0c54"
+    },
+    {
+      "path": "web/fotograf-modelleri.js",
+      "bytes": 18183,
+      "sha256": "1852719a75c8926925f4a763a2568f884170ef26e32cbc3c12ed1b8a2c1d4a8c"
+    },
+    {
+      "path": "web/index.html",
+      "bytes": 5066,
+      "sha256": "88fb238eefc1318ad8326ec445ecc363648df186765061b7ba46691c2ca19b97"
+    },
+    {
+      "path": "web/model-inceleme.html",
+      "bytes": 2755,
+      "sha256": "3a896c32027f2edb30d522d984581353993ccfd12f056181924dae4403dfcfaa"
+    },
+    {
+      "path": "web/model-inceleme.js",
+      "bytes": 7215,
+      "sha256": "836b96cc2a47fe20a0157945289dc5c6ba638ac6f3a17ba9a2bfba74f6731976"
+    },
+    {
+      "path": "web/model-stil.css",
+      "bytes": 5773,
+      "sha256": "4dc1108ae6236527cdf29bd70728a36caf505c4bda84fb6c93bbba7d663a5d88"
+    },
+    {
+      "path": "web/modeller.json",
+      "bytes": 18661,
+      "sha256": "d3f8907f4f03abe32055656a933f98208813d3d8bc89c170f6d87b38db8d31f2"
+    },
+    {
+      "path": "web/sahne.js",
+      "bytes": 13279,
+      "sha256": "a7ff9edd48548a8390eafc615daf9c4ee92c14321f43e91e009ed8800bbf4c1f"
+    },
+    {
+      "path": "web/stil.css",
+      "bytes": 8795,
+      "sha256": "0c0e5beaa5693a1037e4c7c9124442cde759fcd45a89090eff20c69a8eefa98a"
+    },
+    {
+      "path": "web/vendor/GLTFExporter.js",
+      "bytes": 86386,
+      "sha256": "163c6208605741282c444a659d4b8ac770e9007f9cd68aedb3f0f62dcfdfb841"
+    },
+    {
+      "path": "web/vendor/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "web/vendor/three.core.js",
+      "bytes": 1408569,
+      "sha256": "283be43b2229e15f46dac84cd19354ede5f06cac7ffb185e765cfcfb2c1eec90"
+    },
+    {
+      "path": "web/vendor/three.module.js",
+      "bytes": 631039,
+      "sha256": "d835eab0b3bca3fdfd51e2ce7d06911f4a089b08db73cc3cd70fe5e3005a623f"
+    },
+    {
+      "path": "web/veri.json",
+      "bytes": 194397,
+      "sha256": "3983c9533987011e3c82ec66eb87fe690300dc8b78e8b7c4f92899108756392a"
+    }
+  ]
+}

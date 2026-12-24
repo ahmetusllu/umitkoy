@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fotoğraftan 3D · Mutlukent</title><link rel="stylesheet" href="model-stil.css"></head>
+<body>
+<header><a href="./" class="back">← Sokak atlası</a><span class="brand">fotoğraftan<span>hacme</span></span><span class="edition">MUTLUKENT / GÖRSEL ÇALIŞMA</span><a href="fotograf-arsivi.html" class="back">Fotoğraf arşivi ↗</a><a href="../krokiler/fotograf_obje_envanteri.csv" download>Obje envanteri ↓</a></header>
+<main>
+<aside>
+  <div class="eyebrow">GOOGLE MAPS REFERANSLARI</div><h1>Fotoğraftaki<br>mekânı tanı.</h1><p class="lead">Görünen biçimler, renkler ve malzemelerden oluşturulan 3D görsel modeller.</p>
+  <label class="select-label" for="cafe">KAFE</label><select id="cafe" aria-label="Kafe seç"></select>
+  <p id="summary"></p><div class="scale-note"><b>Ölçeksiz görsel çalışma</b><span>Model birimleri gerçek metreye kalibre edilmedi. Harita konumu, oda alanı ve gerçek kapı koordinatı atanmadı.</span></div>
+  <div class="section-title">8 MODELLEME KATEGORİSİ</div><div id="categories"></div>
+  <div id="business-note"></div>
+  <button id="download">3D modeli indir <span>.GLB ↓</span></button><p class="hint">Blender, Godot ve Three.js ile açılabilir. Dosyada kaynak kimliği ve ölçek belirsizliği bulunur.</p>
+  <details id="missing-panel"><summary>Görünmeyenler ve eksikler</summary><ul id="missing"></ul></details>
+</aside>
+<section class="work">
+  <div class="toolbar"><span id="model-title">Model yükleniyor</span><div><button id="all">Bütün model</button><button id="reset">Görünümü sıfırla ↺</button></div></div>
+  <div class="viewport"><div id="model-canvas"></div><div class="badge"><span>●</span> FOTOĞRAFA DAYALI / ÖLÇEKSİZ</div><div class="interaction">Sürükle: döndür · Tekerlek: yaklaş</div><div id="unseen" hidden><b>Bu bölüm fotoğrafta görünmüyor.</b><p>Gözlem bulunmadığı için geometri üretilmedi.</p></div><div class="model-caption" id="model-caption"></div><div id="loading">3D modeller hazırlanıyor…</div></div>
+  <div class="reference"><a id="photo-link" target="_blank" rel="noopener"><img id="source-photo" alt="Modelin Google Maps kaynak fotoğrafı"></a><div class="source-text"><div class="eyebrow">İNCELENEN TEKİL FOTOĞRAF</div><h2 id="photo-author"></h2><p id="photo-date"></p><p id="photo-provenance"></p><a id="source-open" target="_blank" rel="noopener">Google Maps’te fotoğrafı aç ↗</a></div><p class="reference-note">Bu panel keşif referansını gösterir. Model dokuları yeniden çizilmiş desenlerdir; fotoğraf pikselleri 3D modele gömülmedi.</p></div>
+</section>
+</main><script type="module" src="model-inceleme.js"></script></body></html>
